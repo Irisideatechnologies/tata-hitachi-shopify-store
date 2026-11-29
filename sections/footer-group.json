@@ -14,6 +14,23 @@
     "footer": {
       "type": "footer",
       "blocks": {
+        "logo_social_nq6djg": {
+          "type": "logo_social",
+          "settings": {
+            "logo": "shopify://shop_images/Tata_Hitachi_Composite_Logo.png",
+            "logo_height": 50,
+            "show_social": false,
+            "enable_follow_on_shop": false
+          }
+        },
+        "brand_information": {
+          "type": "brand_information",
+          "settings": {
+            "heading": "Tata Hitache",
+            "text": "<p>Miniture is one of the biggest international fashion companies, one of the world’s largest distribution groups.</p>",
+            "opened": false
+          }
+        },
         "link_list_WWnqeQ": {
           "type": "link_list",
           "settings": {
@@ -21,15 +38,6 @@
             "menu": "bestsellers",
             "container_width": 50,
             "opened": true
-          }
-        },
-        "brand_information": {
-          "type": "brand_information",
-          "disabled": true,
-          "settings": {
-            "heading": "Our story",
-            "text": "<p>Miniture is one of the biggest international fashion companies, one of the world’s largest distribution groups.</p>",
-            "opened": false
           }
         },
         "link_list-1": {
@@ -52,8 +60,9 @@
         }
       },
       "block_order": [
-        "link_list_WWnqeQ",
+        "logo_social_nq6djg",
         "brand_information",
+        "link_list_WWnqeQ",
         "link_list-1",
         "link_list-2"
       ],

@@ -1332,6 +1332,51 @@
         "padding_bottom": 90,
         "hide_on_mobile": false
       }
+    },
+    "newsletter_qQMffF": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_pNkLYV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sign up and save",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2"
+          }
+        },
+        "text_gW6VAH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Be the first to know when we launch.</p>",
+            "text_font": "body",
+            "text_size": "subtext-md",
+            "text_max_size": 32,
+            "text_line_height": 1.6,
+            "text_letter_spacing": 0,
+            "text_capitalize": false,
+            "secondary_color": false
+          }
+        },
+        "form_P8zhTU": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_pNkLYV",
+        "text_gW6VAH",
+        "form_P8zhTU"
+      ],
+      "name": "t:sections.newsletter.name",
+      "settings": {
+        "content_width": "medium",
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "color_scheme": "",
+        "padding_top": 90,
+        "padding_bottom": 90,
+        "narrow": true
+      }
     }
   },
   "order": [
@@ -1342,6 +1387,7 @@
     "collection_list_nVNYjK",
     "video_image_with_text_FVwbKM",
     "lookbook_Kz3PAH",
-    "custom_section_HhnrjK"
+    "custom_section_HhnrjK",
+    "newsletter_qQMffF"
   ]
 }

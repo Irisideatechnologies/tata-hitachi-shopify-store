@@ -906,7 +906,7 @@
       ],
       "name": "t:sections.collection-list.name",
       "settings": {
-        "card_style": "overlap",
+        "card_style": "card",
         "image_type": "collection",
         "image_ratio": "square",
         "show_products_count": true,

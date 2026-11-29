@@ -35,8 +35,8 @@
         "link_list-1": {
           "type": "link_list",
           "settings": {
-            "heading": "Quick links",
-            "menu": "footer",
+            "heading": "Important Links",
+            "menu": "footermenu_shopcategories",
             "container_width": 50,
             "opened": false
           }

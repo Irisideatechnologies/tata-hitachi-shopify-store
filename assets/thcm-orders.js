@@ -113,7 +113,9 @@
     }
 
     function orderRequest(method, requestPath, body, options) {
-      return api.keyRequest(method, requestPath, body, options);
+      // Keep the shared loader visible until the page request settles.
+      var loaderOptions = options || { mode: 'overlay', label: 'Loading orders...' };
+      return api.keyRequest(method, requestPath, body, loaderOptions);
     }
 
     function orderNo(o) {

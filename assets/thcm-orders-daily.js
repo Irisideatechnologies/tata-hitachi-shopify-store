@@ -9,6 +9,10 @@
     if (!isLoggedIn || !api) return;
     var dailyBase = '/api/sap/daily-exports';
 
+    function dailyRequest(method, path, body, options) {
+      return api.keyRequest(method, path, body, options || { mode: 'overlay', label: 'Loading daily orders...' });
+    }
+
     var PAGE_SIZE = 25;
     var DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
     var $ = function (s) { return root.querySelector(s); };
@@ -280,7 +284,7 @@
       if (detailRequests[key]) return detailRequests[key];
       setModalState('is-loading');
       var detailPath = dailyBase + '/' + encodeURIComponent(record.id) + '/view';
-      var request = api.keyRequest('GET', detailPath).then(function (res) {
+      var request = dailyRequest('GET', detailPath).then(function (res) {
         if (!res.data || !Array.isArray(res.data.rows)) throw new Error('The export preview is incomplete.');
         detailCache[key] = res.data;
         delete detailRequests[key];
@@ -355,7 +359,7 @@
     function loadHistory(id, from, to, cursor) {
       var path = dailyBase + '?from=' + encodeURIComponent(from) + '&to=' + encodeURIComponent(to) + '&limit=' + PAGE_SIZE;
       if (cursor) path += '&after=' + encodeURIComponent(cursor);
-      return api.keyRequest('GET', path).then(function (res) {
+      return dailyRequest('GET', path).then(function (res) {
         if (id !== state.requestId) return;
         if (res.denied) throw new Error('Access denied.');
         if (res.success === false) throw new Error(res.message || 'Could not load daily exports.');

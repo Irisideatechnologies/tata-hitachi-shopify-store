@@ -154,7 +154,7 @@
       loading();
       console.log('[analytics] request', bodyData);
       api
-        .keyRequest('POST', '/api/trending-products', bodyData)
+        .keyRequest('POST', '/api/trending-products', bodyData, { mode: 'overlay', label: 'Loading order analytics...' })
         .then(function (response) {
           if (id !== state.requestId) return;
           state.rows = Array.isArray(response && response.data) ? response.data : [];

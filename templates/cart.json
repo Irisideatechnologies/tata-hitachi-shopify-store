@@ -30,7 +30,9 @@
         },
         "buttons": {
           "type": "buttons",
-          "settings": {}
+          "settings": {
+            "show_accelerated_buttons": true
+          }
         }
       },
       "block_order": [
@@ -40,11 +42,13 @@
         "buttons"
       ],
       "settings": {
-        "heading_size": "title-xl tracking-heading",
+        "heading_size": "title-md",
         "heading_alignment": "md:items-end",
         "heading_tag": "h1",
         "show_vendor": false,
+        "show_payment_icons": true,
         "show_shipping_calculator": true,
+        "add_discount_code": true,
         "padding_top": 72,
         "padding_bottom": 60,
         "full_width": false
@@ -64,6 +68,7 @@
         "heading_tag": "h2",
         "subheading": "",
         "description": "",
+        "color_scheme": "",
         "padding_top": 60,
         "padding_bottom": 100,
         "full_width": false

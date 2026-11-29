@@ -44,8 +44,8 @@
         "link_list-2": {
           "type": "link_list",
           "settings": {
-            "heading": "Information",
-            "menu": "",
+            "heading": "Shop",
+            "menu": "footer",
             "container_width": 50,
             "opened": false
           }

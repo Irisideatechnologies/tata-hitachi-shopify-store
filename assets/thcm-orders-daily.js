@@ -7,7 +7,11 @@
     var api = window.THCM_API;
     var isLoggedIn = !!(auth && auth.isLoggedIn && auth.isLoggedIn());
     if (!isLoggedIn || !api) return;
-    var dailyBase = '/api/sap/daily-exports';
+    var isAdmin = !!(auth && auth.isAdmin && auth.isAdmin());
+    // Admin cron exports and employee/SAP exports are stored separately and
+    // exposed through different API resources. Keep one base path so the
+    // existing list, detail and download flows stay in sync.
+    var dailyBase = isAdmin ? '/api/admin/daily-exports' : '/api/sap/daily-exports';
 
     function dailyRequest(method, path, body, options) {
       return api.keyRequest(method, path, body, options || { mode: 'overlay', label: 'Loading daily orders...' });
@@ -283,7 +287,7 @@
       if (detailCache[key]) { renderModalDetail(record, detailCache[key]); return; }
       if (detailRequests[key]) return detailRequests[key];
       setModalState('is-loading');
-      var detailPath = dailyBase + '/' + encodeURIComponent(record.id) + '/view';
+      var detailPath = dailyBase + '/' + encodeURIComponent(record.id) + (isAdmin ? '' : '/view');
       var request = dailyRequest('GET', detailPath).then(function (res) {
         if (!res.data || !Array.isArray(res.data.rows)) throw new Error('The export preview is incomplete.');
         detailCache[key] = res.data;

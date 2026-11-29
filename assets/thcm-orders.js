@@ -708,7 +708,7 @@
     var panels = root.querySelectorAll('[data-panel]');
     var myLoaded = false;
     mainTabs.forEach(function (b) {
-      if (b.getAttribute('data-main-tab') === 'daily') b.hidden = false;
+      if (isAdmin && b.getAttribute('data-main-tab') === 'daily') b.hidden = false;
     });
 
     function renderSourceTabs() {
@@ -747,6 +747,7 @@
 
     function setTab(tab, silent) {
       if (tab !== 'daily' && tab !== 'my' && tab !== 'analytics') tab = 'my';
+      if (!isAdmin && (tab === 'daily' || tab === 'analytics')) tab = 'my';
       root.setAttribute('data-active-tab', tab);
       mainTabs.forEach(function (b) {
         var on = b.getAttribute('data-main-tab') === tab;
@@ -773,7 +774,8 @@
     renderChips();
     var wantTab = getParam('tab');
     // Admin lands on Daily Orders, employees on All Orders
-    setTab(wantTab === 'analytics' && isAdmin ? 'analytics' : (wantTab === 'my' ? 'my' : (wantTab === 'daily' || isAdmin ? 'daily' : 'my')), true);
+    var initialTab = wantTab === 'analytics' && isAdmin ? 'analytics' : (wantTab === 'my' ? 'my' : (isAdmin ? 'daily' : 'my'));
+    setTab(initialTab, true);
     window.addEventListener('pageshow', function (event) {
       if (event.persisted && root.getAttribute('data-active-tab') === 'my') load();
     });

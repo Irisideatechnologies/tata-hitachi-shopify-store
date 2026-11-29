@@ -21,7 +21,7 @@
         <table class="mae__table">
           <thead>
             <tr>
-              <th>User ID</th><th>Ticket ID</th><th>Name</th><th>Email</th><th>Phone</th><th class="mae__actions-col">Actions</th>
+              <th>User ID</th><th>Ticket ID</th><th>Name</th><th>Email</th><th>Role</th><th>Phone</th><th class="mae__actions-col">Actions</th>
             </tr>
           </thead>
           <tbody id="mae-rows"></tbody>
@@ -50,7 +50,7 @@
       <div class="mae-field"><label for="mae-f-employeeId">User ID</label><input class="mae-input" id="mae-f-employeeId" name="employeeId" inputmode="numeric" autocomplete="off"><small class="mae-err" data-err="employeeId"></small></div>
       <div class="mae-field"><label for="mae-f-ticketId">Ticket ID</label><input class="mae-input" id="mae-f-ticketId" name="ticketId" autocomplete="off"><small class="mae-err" data-err="ticketId"></small></div>
       <div class="mae-field"><label for="mae-f-phone">Phone</label><input class="mae-input" id="mae-f-phone" name="phone" type="tel" autocomplete="off"><small class="mae-err" data-err="phone"></small></div>
-      <div class="mae-field"><label for="mae-f-password" id="mae-pass-label">Password</label><input class="mae-input" id="mae-f-password" name="password" type="password" autocomplete="new-password"><small class="mae-err" data-err="password"></small></div>
+      <div class="mae-field"><label for="mae-f-password" id="mae-pass-label">Password</label><span class="mae-password-control"><input class="mae-input" id="mae-f-password" name="password" type="password" autocomplete="new-password"><button type="button" class="mae-password-toggle" id="mae-password-toggle" aria-label="Show password" aria-pressed="false"><svg class="mae-eye mae-eye--show" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><svg class="mae-eye mae-eye--hide" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 3 18 18M10.6 6.2A10.8 10.8 0 0 1 12 6c6 0 9.5 6 9.5 6a17.6 17.6 0 0 1-3.1 3.7M6.1 6.8C3.8 8.4 2.5 12 2.5 12s3.5 6 9.5 6c1.1 0 2.1-.2 3-.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></span><small class="mae-err" data-err="password"></small></div>
       <div class="mae-field mae-admin-option"><label for="mae-f-admin"><input id="mae-f-admin" name="admin" type="checkbox"> Make this user Admin</label></div>
       <p class="mae-err mae-err--form" id="mae-form-error" hidden></p>
       <div class="mae-dialog__actions">
@@ -95,6 +95,9 @@
   .mae__table th, .mae__table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(128,128,128,.25); word-break: break-word; }
   .mae__table th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; opacity: .7; }
   .mae__actions-col { width: 140px; }
+  .mae-role-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 54px; padding: 4px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .04em; line-height: 1.2; }
+  .mae-role-badge--admin { color: #166534; background: #dcfce7; }
+  .mae-role-badge--employee { color: #374151; background: #f3f4f6; }
   .mae__row-actions { display: flex; gap: 6px; }
   .mae__cards { display: none; }
   .mae-card { border: 1px solid rgba(128,128,128,.3); border-radius: 12px; padding: 14px; margin-bottom: 12px; font-size: 14px; }
@@ -123,6 +126,14 @@
   .mae-dialog form { display: block; width: 100%; margin: 0; }
   .mae-dialog .mae-field > .mae-input { display: block; width: 100%; min-height: 42px; color: #111; background: #fff; border: 1px solid #c7cdd4; border-radius: 8px; appearance: none; }
   .mae-dialog .mae-field > .mae-input:focus { border-color: #111; outline: 2px solid rgba(17,17,17,.15); outline-offset: 1px; }
+  .mae-password-control { position: relative; display: block; }
+  .mae-password-control .mae-input { padding-right: 46px; }
+  .mae-password-toggle { position: absolute; top: 50%; right: 8px; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 0; transform: translateY(-50%); color: #4b5563; background: transparent; border: 0; border-radius: 6px; cursor: pointer; }
+  .mae-password-toggle:hover { color: #111; background: #f3f4f6; }
+  .mae-password-toggle:focus-visible { outline: 2px solid #111; outline-offset: 1px; }
+  .mae-eye { width: 19px; height: 19px; }
+  .mae-eye--hide, .mae-password-toggle[aria-pressed="true"] .mae-eye--show { display: none; }
+  .mae-password-toggle[aria-pressed="true"] .mae-eye--hide { display: block; }
   .mae-toasts { position: fixed; right: 16px; bottom: 16px; z-index: 10002; display: flex; flex-direction: column; gap: 8px; }
   .mae-toast { padding: 12px 16px; border-radius: 8px; color: #fff; background: #2e7d32; font-size: 14px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
   .mae-toast--error { background: #c62828; }
@@ -202,6 +213,19 @@
       return el;
     }
 
+    function employeeRole(emp) {
+      var role = String(emp && (emp.role || emp.userRole || '')).toLowerCase();
+      return (emp && (emp.isAdmin === true || emp.is_admin === true)) || role === 'admin' || role === 'administrator' ? 'ADMIN' : 'EMP';
+    }
+
+    function roleCell(emp) {
+      var td = document.createElement('td');
+      var badge = cell('span', employeeRole(emp));
+      badge.className = 'mae-role-badge mae-role-badge--' + (employeeRole(emp) === 'ADMIN' ? 'admin' : 'employee');
+      td.appendChild(badge);
+      return td;
+    }
+
     function actionButtons(emp) {
       var wrap = document.createElement('div');
       wrap.className = 'mae__row-actions';
@@ -226,7 +250,9 @@
 
       state.items.forEach(function (emp) {
         var tr = document.createElement('tr');
-        [emp.employeeId, emp.ticketId, emp.name, emp.email, emp.phone].forEach(function (v) { tr.appendChild(cell('td', v)); });
+        [emp.employeeId, emp.ticketId, emp.name, emp.email].forEach(function (v) { tr.appendChild(cell('td', v)); });
+        tr.appendChild(roleCell(emp));
+        tr.appendChild(cell('td', emp.phone));
         var actions = document.createElement('td');
         actions.appendChild(actionButtons(emp));
         tr.appendChild(actions);
@@ -235,9 +261,15 @@
         var card = document.createElement('div');
         card.className = 'mae-card';
         var dl = document.createElement('dl');
-        [['User ID', emp.employeeId], ['Ticket ID', emp.ticketId], ['Name', emp.name], ['Email', emp.email], ['Phone', emp.phone]].forEach(function (pair) {
+        [['User ID', emp.employeeId], ['Ticket ID', emp.ticketId], ['Name', emp.name], ['Email', emp.email], ['Role', employeeRole(emp)], ['Phone', emp.phone]].forEach(function (pair) {
           dl.appendChild(cell('dt', pair[0]));
-          dl.appendChild(cell('dd', pair[1]));
+          if (pair[0] === 'Role') {
+            var role = cell('dd', '');
+            role.appendChild(roleCell(emp).firstChild);
+            dl.appendChild(role);
+          } else {
+            dl.appendChild(cell('dd', pair[1]));
+          }
         });
         card.appendChild(dl);
         card.appendChild(actionButtons(emp));
@@ -317,6 +349,18 @@
     var FIELDS = ['name', 'email', 'employeeId', 'ticketId', 'phone', 'password'];
     var activeDialog = null;
     var activeOpener = null;
+    var passwordInput = $('mae-f-password');
+    var passwordToggle = $('mae-password-toggle');
+
+    function setPasswordVisibility(visible) {
+      passwordInput.type = visible ? 'text' : 'password';
+      passwordToggle.setAttribute('aria-pressed', visible ? 'true' : 'false');
+      passwordToggle.setAttribute('aria-label', visible ? 'Hide password' : 'Show password');
+    }
+
+    passwordToggle.addEventListener('click', function () {
+      setPasswordVisibility(passwordInput.type === 'password');
+    });
 
     function focusable(dialog) {
       return Array.prototype.slice.call(dialog.querySelectorAll('button:not([disabled]), input:not([disabled]), [href], [tabindex]:not([tabindex="-1"])')).filter(function (el) {
@@ -369,6 +413,7 @@
     function openForm(emp) {
       state.editing = emp || null;
       form.reset();
+      setPasswordVisibility(false);
       FIELDS.forEach(function (f) { setFieldError(f, ''); });
       setFormError('');
       $('mae-form-title').textContent = emp ? 'Edit User' : 'Add User';

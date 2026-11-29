@@ -1344,19 +1344,6 @@
             "heading_tag": "h2"
           }
         },
-        "text_gW6VAH": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Be the first to know when we launch.</p>",
-            "text_font": "body",
-            "text_size": "subtext-md",
-            "text_max_size": 32,
-            "text_line_height": 1.6,
-            "text_letter_spacing": 0,
-            "text_capitalize": false,
-            "secondary_color": false
-          }
-        },
         "form_P8zhTU": {
           "type": "form",
           "settings": {}
@@ -1364,7 +1351,6 @@
       },
       "block_order": [
         "heading_pNkLYV",
-        "text_gW6VAH",
         "form_P8zhTU"
       ],
       "name": "t:sections.newsletter.name",

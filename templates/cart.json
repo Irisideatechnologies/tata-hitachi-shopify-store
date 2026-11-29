@@ -22,12 +22,6 @@
           "type": "subtotal",
           "settings": {}
         },
-        "cart_note": {
-          "type": "cart_note",
-          "settings": {
-            "heading": "Add a note to your order"
-          }
-        },
         "buttons": {
           "type": "buttons",
           "settings": {
@@ -38,17 +32,16 @@
       "block_order": [
         "free_shipping",
         "subtotal",
-        "cart_note",
         "buttons"
       ],
       "settings": {
         "heading_size": "title-md",
-        "heading_alignment": "md:items-end",
+        "heading_alignment": "md:items-center md:flex-col",
         "heading_tag": "h1",
         "show_vendor": false,
-        "show_payment_icons": true,
-        "show_shipping_calculator": true,
-        "add_discount_code": true,
+        "show_payment_icons": false,
+        "show_shipping_calculator": false,
+        "add_discount_code": false,
         "padding_top": 72,
         "padding_bottom": 60,
         "full_width": false

@@ -182,17 +182,24 @@
             {%- endif -%}
           {%- endfor -%} {% endcomment %}
            {%- for media in product.media -%}
-  {%- render 'product-thumbnail',
+  {%- render 'product-media',
     product: product,
+    product_id: product_id,
+    section_id: section_id,
     product_variant: product_variant,
     media: media,
     featured_media: featured_media,
     variant_images: variant_images,
     hide_variants: hide_variants,
+    gallery_layout: gallery_layout,
+    image_zoom: image_zoom,
     image_fill: image_fill,
     image_ratio: image_ratio,
     image_ratio_mobile: image_ratio_mobile,
-    position: forloop.index0
+    preload: forloop.first,
+    sizes: sizes,
+    autoplay: enable_video_autoplay,
+    loop: enable_video_looping
   -%}
 {%- endfor -%}
         </div>

@@ -33,7 +33,7 @@
       "settings": {
         "transparent_header": false,
         "show_image": true,
-        "image": "shopify://shop_images/THCM_Website_Thumbnails_Clothing.png",
+        "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
         "image_height": "400px",
         "content_position": "md:items-center md:justify-start",
         "text_alignment": "left",

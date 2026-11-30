@@ -406,7 +406,7 @@
           "name": "t:blocks.image-slide.name",
           "settings": {
             "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
-            "aspect_ratio": "wide",
+            "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,

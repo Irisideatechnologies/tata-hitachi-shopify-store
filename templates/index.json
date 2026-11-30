@@ -142,13 +142,13 @@
         "slide-1"
       ],
       "settings": {
-        "autoplay": true,
+        "autoplay": false,
         "autoplay_speed": 7,
         "show_navigation": true,
         "section_width": "full_width",
         "corner_radius": 20,
-        "image_height": "100vh",
-        "content_width": "large",
+        "image_height": "adapt",
+        "content_width": "small",
         "image_height_mobile": "500px",
         "accessibility_info": "Slideshow about our brand",
         "padding_top": 0,

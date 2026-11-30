@@ -158,7 +158,7 @@
             -%}
           {%- endif -%}
 
-          {%- for media in product.media -%}
+          {% comment %} {%- for media in product.media -%}
             {%- if media.id != featured_media.id -%}
               {%- render 'product-media',
                 product: product,
@@ -180,7 +180,21 @@
                 loop: enable_video_looping
               -%}
             {%- endif -%}
-          {%- endfor -%}
+          {%- endfor -%} {% endcomment %}
+           {%- for media in product.media -%}
+  {%- render 'product-thumbnail',
+    product: product,
+    product_variant: product_variant,
+    media: media,
+    featured_media: featured_media,
+    variant_images: variant_images,
+    hide_variants: hide_variants,
+    image_fill: image_fill,
+    image_ratio: image_ratio,
+    image_ratio_mobile: image_ratio_mobile,
+    position: forloop.index0
+  -%}
+{%- endfor -%}
         </div>
       </slider-element>
 

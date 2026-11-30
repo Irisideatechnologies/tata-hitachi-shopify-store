@@ -22,7 +22,7 @@
             "external": false,
             "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Cart.jpg",
             "aspect_ratio_mobile": "portrait",
-            "horizontal_alignment": "start",
+            "horizontal_alignment": "center",
             "color_scheme": "scheme-1",
             "color_overlay": "#000000",
             "overlay_opacity": 0

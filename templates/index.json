@@ -97,7 +97,7 @@
         "slide-1": {
           "type": "_slide-image",
           "settings": {
-            "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
+            "image": "shopify://shop_images/Rectangle_45.webp",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
@@ -145,7 +145,7 @@
         "autoplay": false,
         "autoplay_speed": 7,
         "show_navigation": false,
-        "section_width": "page_width",
+        "section_width": "full_width",
         "corner_radius": 20,
         "image_height": "750px",
         "content_width": "small",

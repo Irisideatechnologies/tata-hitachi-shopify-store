@@ -141,7 +141,7 @@
         "collection_dkDwHp": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-dump-truck",
+            "collection": "souvenirs-accessories-fridge-magnet",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -153,7 +153,7 @@
         "collection_CNitXV": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-excavator",
+            "collection": "souvenirs-accessories-mini-photo-frame",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -165,7 +165,7 @@
         "collection_8i6xGB": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-wheel-loader",
+            "collection": "clothing-magnetic-badge",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -177,7 +177,19 @@
         "collection_YzaxFH": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-toy",
+            "collection": "travel-luggage-tag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_yCTifJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "souvenirs-accessories-golf-ball",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -192,7 +204,8 @@
         "collection_dkDwHp",
         "collection_CNitXV",
         "collection_8i6xGB",
-        "collection_YzaxFH"
+        "collection_YzaxFH",
+        "collection_yCTifJ"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

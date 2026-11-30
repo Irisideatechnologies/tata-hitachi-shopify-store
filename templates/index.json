@@ -321,6 +321,46 @@
     "slideshow": {
       "type": "slideshow",
       "blocks": {
+        "slide_image_3x6BAL": {
+          "type": "_slide-image",
+          "name": "t:blocks.image-slide.name",
+          "settings": {
+            "image": "shopify://shop_images/THCM_Website_Banner_Clothing.jpg",
+            "aspect_ratio": "adapt",
+            "link": "",
+            "accessibility_info": "",
+            "external": false,
+            "aspect_ratio_mobile": "adapt",
+            "horizontal_alignment": "start",
+            "color_scheme": "",
+            "color_overlay": "#000000",
+            "overlay_opacity": 0
+          },
+          "blocks": {
+            "slide-content": {
+              "type": "slide-content",
+              "static": true,
+              "settings": {
+                "content_direction": "col",
+                "horizontal_alignment_flex_direction_column": "start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fit-content",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fit",
+                "custom_height": 100,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": []
+        },
         "slide_image_yY7kk4": {
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
@@ -403,6 +443,7 @@
         }
       },
       "block_order": [
+        "slide_image_3x6BAL",
         "slide_image_yY7kk4",
         "slide_image_eMG6zr"
       ],

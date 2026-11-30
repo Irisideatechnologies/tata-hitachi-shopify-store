@@ -33,7 +33,7 @@
       "settings": {
         "transparent_header": false,
         "show_image": true,
-        "image": "shopify://shop_images/THCM_Banner_Website_Scale_Models_2.png",
+        "image": "shopify://shop_images/THCM_Website_Thumbnail_Drinkware.jpg",
         "image_height": "400px",
         "content_position": "md:items-start md:justify-center",
         "text_alignment": "center",

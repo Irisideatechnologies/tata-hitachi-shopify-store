@@ -324,11 +324,12 @@
         "slide-1": {
           "type": "_slide-image",
           "settings": {
-            "image": "shopify://shop_images/THCM_Banner_Website_Cart.png",
+            "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,
+            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Cart.jpg",
             "aspect_ratio_mobile": "adapt",
             "horizontal_alignment": "start",
             "color_scheme": "scheme-1",

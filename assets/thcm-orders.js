@@ -88,6 +88,11 @@
 
     function lower(v) { return String(v == null ? '' : v).trim().toLowerCase(); }
 
+    function hasMapTag(order) {
+      var tags = Array.isArray(order && order.tags) ? order.tags : String(order && order.tags || '').split(',');
+      return tags.some(function (tag) { return lower(tag) === 'map'; });
+    }
+
     function getMapNo(order) {
       if (!order || !order.orderNote) return '';
       var match = /MAP\s*NO[ \t]*:[ \t]*([^\r\n]*)/i.exec(String(order.orderNote));
@@ -328,7 +333,7 @@
 
     function fulfillOrder(order, button) {
       if (!isAdmin || !order.shopifyOrderId || button.disabled || lower(order.financialStatus) !== 'paid') return;
-      if (String(order.channel || '').toUpperCase() !== 'MAP') {
+      if (!hasMapTag(order)) {
         if (THCM_FOR_STORE_ORDERS) return;
         if (!window.confirm('Mark order ' + orderNo(order) + ' as fulfilled?')) return;
         button.disabled = true;
@@ -501,7 +506,7 @@
     function path(limit, cursor) {
       // Dashboard Orders is API-key protected. Employee scope is supplied only as the
       // authenticated employee's email; the API key is added by THCM_API.keyRequest.
-      var p = isAdmin ? '/api/admin/orders?limit=' + limit + '&channel=' + encodeURIComponent(state.source) : '/api/dashboard/orders?limit=' + limit + '&email=' + encodeURIComponent(email());
+      var p = isAdmin ? '/api/admin/orders?limit=' + limit + '&tag=' + encodeURIComponent(state.source) : '/api/dashboard/orders?limit=' + limit + '&email=' + encodeURIComponent(email());
       if (state.day) {
         var day = resolveDay(state.day);
         // Send the exact IST calendar-day instants so the database query does not depend on

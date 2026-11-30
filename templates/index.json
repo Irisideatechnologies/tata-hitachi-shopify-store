@@ -321,90 +321,11 @@
     "slideshow": {
       "type": "slideshow",
       "blocks": {
-        "slide-1": {
-          "type": "_slide-image",
-          "settings": {
-            "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
-            "aspect_ratio": "adapt",
-            "link": "",
-            "accessibility_info": "",
-            "external": false,
-            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Cart.jpg",
-            "aspect_ratio_mobile": "adapt",
-            "horizontal_alignment": "start",
-            "color_scheme": "scheme-1",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          },
-          "blocks": {
-            "slide-content": {
-              "type": "slide-content",
-              "static": true,
-              "settings": {
-                "content_direction": "col",
-                "horizontal_alignment_flex_direction_column": "start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fit-content",
-                "custom_width": 51,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fill",
-                "custom_height": 100,
-                "padding-block-start": 60,
-                "padding-block-end": 30,
-                "padding-inline-start": 100,
-                "padding-inline-end": 30
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        },
-        "slide_image_GMFwYT": {
-          "type": "_slide-image",
-          "settings": {
-            "image": "shopify://shop_images/THCM_Banner_Website_Scale_Models_2.png",
-            "aspect_ratio": "adapt",
-            "link": "",
-            "accessibility_info": "",
-            "external": false,
-            "aspect_ratio_mobile": "adapt",
-            "horizontal_alignment": "start",
-            "color_scheme": "scheme-1",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          },
-          "blocks": {
-            "slide-content": {
-              "type": "slide-content",
-              "static": true,
-              "settings": {
-                "content_direction": "col",
-                "horizontal_alignment_flex_direction_column": "start",
-                "vertical_alignment_flex_direction_column": "center",
-                "gap": 12,
-                "width": "fit-content",
-                "custom_width": 51,
-                "width_mobile": "fill",
-                "custom_width_mobile": 100,
-                "height": "fill",
-                "custom_height": 100,
-                "padding-block-start": 30,
-                "padding-block-end": 30,
-                "padding-inline-start": 30,
-                "padding-inline-end": 30
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": []
-        },
-        "slide_image_Hn3ayf": {
+        "slide_image_eMG6zr": {
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
           "settings": {
-            "image": "shopify://shop_images/THCM_Banner_Website.png",
+            "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
@@ -442,9 +363,7 @@
         }
       },
       "block_order": [
-        "slide-1",
-        "slide_image_GMFwYT",
-        "slide_image_Hn3ayf"
+        "slide_image_eMG6zr"
       ],
       "settings": {
         "autoplay": true,
@@ -844,7 +763,7 @@
             "title": "",
             "description": "",
             "overlay_content": false,
-            "color_text": "#000000",
+            "color_text": "#ffffff",
             "color_overlay": "#000000",
             "overlay_opacity": 0
           }
@@ -856,7 +775,7 @@
             "title": "",
             "description": "",
             "overlay_content": true,
-            "color_text": "#ffffff",
+            "color_text": "#1E1D1D",
             "color_overlay": "#000000",
             "overlay_opacity": 0
           }
@@ -868,9 +787,9 @@
             "title": "",
             "description": "",
             "overlay_content": true,
-            "color_text": "#000000",
+            "color_text": "#ffffff",
             "color_overlay": "#000000",
-            "overlay_opacity": 0
+            "overlay_opacity": 30
           }
         },
         "collection_BtrwVP": {
@@ -892,9 +811,9 @@
             "title": "",
             "description": "",
             "overlay_content": true,
-            "color_text": "#000000",
+            "color_text": "#ffffff",
             "color_overlay": "#000000",
-            "overlay_opacity": 0
+            "overlay_opacity": 30
           }
         }
       },
@@ -907,7 +826,7 @@
       ],
       "name": "t:sections.collection-list.name",
       "settings": {
-        "card_style": "overlap",
+        "card_style": "card",
         "image_type": "collection",
         "image_ratio": "square",
         "show_products_count": true,
@@ -922,7 +841,7 @@
         "heading_tag": "h2",
         "subheading": "",
         "description": "",
-        "color_scheme": "",
+        "color_scheme": "scheme-1",
         "padding_top": 90,
         "padding_bottom": 90,
         "full_width": false
@@ -1333,6 +1252,38 @@
         "padding_bottom": 90,
         "hide_on_mobile": false
       }
+    },
+    "newsletter_qQMffF": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_pNkLYV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sign up and save",
+            "heading_size": "title-lg tracking-heading",
+            "heading_tag": "h2"
+          }
+        },
+        "form_P8zhTU": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_pNkLYV",
+        "form_P8zhTU"
+      ],
+      "custom_css": [],
+      "name": "t:sections.newsletter.name",
+      "settings": {
+        "content_width": "medium",
+        "text_alignment": "left",
+        "text_alignment_mobile": "left",
+        "color_scheme": "",
+        "padding_top": 90,
+        "padding_bottom": 90,
+        "narrow": true
+      }
     }
   },
   "order": [
@@ -1343,6 +1294,7 @@
     "collection_list_nVNYjK",
     "video_image_with_text_FVwbKM",
     "lookbook_Kz3PAH",
-    "custom_section_HhnrjK"
+    "custom_section_HhnrjK",
+    "newsletter_qQMffF"
   ]
 }

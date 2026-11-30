@@ -147,7 +147,7 @@
         "show_navigation": true,
         "section_width": "full_width",
         "corner_radius": 20,
-        "image_height": "adapt",
+        "image_height": "750px",
         "content_width": "small",
         "image_height_mobile": "500px",
         "accessibility_info": "Slideshow about our brand",

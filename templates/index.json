@@ -45,7 +45,7 @@
                 "custom_height": 100,
                 "padding-block-start": 60,
                 "padding-block-end": 30,
-                "padding-inline-start": 100,
+                "padding-inline-start": 56,
                 "padding-inline-end": 30
               },
               "blocks": {}

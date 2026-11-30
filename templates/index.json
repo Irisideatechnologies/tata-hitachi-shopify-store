@@ -845,7 +845,7 @@
             "overlay_content": false,
             "color_text": "#ffffff",
             "color_overlay": "#000000",
-            "overlay_opacity": 0
+            "overlay_opacity": 30
           }
         },
         "collection_RDePUh": {
@@ -857,7 +857,7 @@
             "overlay_content": true,
             "color_text": "#ffffff",
             "color_overlay": "#000000",
-            "overlay_opacity": 0
+            "overlay_opacity": 30
           }
         },
         "collection_JnxhgW": {
@@ -906,7 +906,7 @@
       ],
       "name": "t:sections.collection-list.name",
       "settings": {
-        "card_style": "card",
+        "card_style": "overlap",
         "image_type": "collection",
         "image_ratio": "square",
         "show_products_count": true,
@@ -921,7 +921,7 @@
         "heading_tag": "h2",
         "subheading": "",
         "description": "",
-        "color_scheme": "scheme-1",
+        "color_scheme": "",
         "padding_top": 90,
         "padding_bottom": 90,
         "full_width": false
@@ -1332,38 +1332,6 @@
         "padding_bottom": 90,
         "hide_on_mobile": false
       }
-    },
-    "newsletter_qQMffF": {
-      "type": "newsletter",
-      "blocks": {
-        "heading_pNkLYV": {
-          "type": "heading",
-          "settings": {
-            "heading": "Sign up and save",
-            "heading_size": "title-lg tracking-heading",
-            "heading_tag": "h2"
-          }
-        },
-        "form_P8zhTU": {
-          "type": "form",
-          "settings": {}
-        }
-      },
-      "block_order": [
-        "heading_pNkLYV",
-        "form_P8zhTU"
-      ],
-      "custom_css": [],
-      "name": "t:sections.newsletter.name",
-      "settings": {
-        "content_width": "medium",
-        "text_alignment": "left",
-        "text_alignment_mobile": "left",
-        "color_scheme": "",
-        "padding_top": 90,
-        "padding_bottom": 90,
-        "narrow": true
-      }
     }
   },
   "order": [
@@ -1374,7 +1342,6 @@
     "collection_list_nVNYjK",
     "video_image_with_text_FVwbKM",
     "lookbook_Kz3PAH",
-    "custom_section_HhnrjK",
-    "newsletter_qQMffF"
+    "custom_section_HhnrjK"
   ]
 }

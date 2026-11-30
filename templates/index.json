@@ -144,16 +144,16 @@
       "settings": {
         "autoplay": false,
         "autoplay_speed": 7,
-        "show_navigation": true,
+        "show_navigation": false,
         "section_width": "full_width",
         "corner_radius": 20,
         "image_height": "750px",
-        "content_width": "large",
+        "content_width": "medium",
         "image_height_mobile": "500px",
         "accessibility_info": "Slideshow about our brand",
         "padding_top": 0,
         "padding_bottom": 0,
-        "enable_parallax": false,
+        "enable_parallax": true,
         "parallax_direction": "vertical"
       }
     },

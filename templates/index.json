@@ -868,7 +868,7 @@
             "collection": "keychains-badges",
             "title": "",
             "description": "",
-            "overlay_content": true,
+            "overlay_content": false,
             "color_text": "#ffffff",
             "color_overlay": "#000000",
             "overlay_opacity": 30

@@ -284,11 +284,11 @@
             "horizontal_alignment_flex_direction_column": "start",
             "vertical_alignment_flex_direction_column": "center",
             "gap": 12,
-            "width": "fill",
+            "width": "custom",
             "custom_width": 100,
-            "width_mobile": "fill",
+            "width_mobile": "custom",
             "custom_width_mobile": 100,
-            "height": "fit",
+            "height": "custom",
             "custom_height": 100,
             "background_media": "none",
             "video_position": "cover",
@@ -314,11 +314,11 @@
             "padding-inline-end": 0
           },
           "blocks": {
-            "image_card_bnTY7C": {
+            "image_card_4VtHCL": {
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Scale_model.jpg",
                 "aspect_ratio": "square",
                 "button_alignment": "left",
                 "button_label": "Kids",
@@ -344,7 +344,7 @@
             }
           },
           "block_order": [
-            "image_card_bnTY7C"
+            "image_card_4VtHCL"
           ]
         },
         "group_hkm7fg": {
@@ -399,7 +399,7 @@
                 "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
-                "button_label": "Accessories",
+                "button_label": "Travel",
                 "button_link": "shopify://collections/all",
                 "button_style": "link",
                 "button_external": false,
@@ -503,10 +503,10 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/THCM_Website_Thumbnail_Scale_model.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
                 "aspect_ratio": "landscape",
                 "button_alignment": "left",
-                "button_label": "Scale Models",
+                "button_label": "Kids",
                 "button_link": "shopify://collections/all",
                 "button_style": "link",
                 "button_external": false,

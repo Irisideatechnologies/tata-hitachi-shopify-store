@@ -319,7 +319,7 @@
               "name": "t:blocks.image-card.name",
               "settings": {
                 "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
-                "aspect_ratio": "adapt",
+                "aspect_ratio": "square",
                 "button_alignment": "left",
                 "button_label": "Kids",
                 "button_link": "shopify://collections/all",
@@ -330,7 +330,7 @@
                 "aspect_ratio_mobile": "adapt",
                 "width": "fill",
                 "custom_width": 100,
-                "width_mobile": "fill",
+                "width_mobile": "fit-content",
                 "custom_width_mobile": 100,
                 "color_scheme": "",
                 "color_overlay": "#000000",
@@ -419,10 +419,39 @@
                 "border_radius": 20
               },
               "blocks": {}
+            },
+            "image_card_RTzV86": {
+              "type": "image-card",
+              "name": "t:blocks.image-card.name",
+              "settings": {
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Souvenir_and_Accessories.jpg",
+                "aspect_ratio": "adapt",
+                "button_alignment": "left",
+                "button_label": "Accessories",
+                "button_link": "shopify://collections/all",
+                "button_style": "link",
+                "button_external": false,
+                "button_icon": false,
+                "button_icon_only": false,
+                "aspect_ratio_mobile": "adapt",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "color_scheme": "",
+                "color_overlay": "#000000",
+                "overlay_opacity": 0,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 20
+              },
+              "blocks": {}
             }
           },
           "block_order": [
-            "image_card_RMETVL"
+            "image_card_RMETVL",
+            "image_card_RTzV86"
           ]
         },
         "group_KXTMUh": {

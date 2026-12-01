@@ -134,12 +134,54 @@
             }
           },
           "block_order": []
+        },
+        "slide_image_EcacQM": {
+          "type": "_slide-image",
+          "settings": {
+            "image": "shopify://shop_images/THCM_Website_Banner_Clothing.jpg",
+            "aspect_ratio": "adapt",
+            "link": "",
+            "accessibility_info": "",
+            "external": false,
+            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Clothing.jpg",
+            "aspect_ratio_mobile": "portrait",
+            "horizontal_alignment": "center",
+            "color_scheme": "scheme-1",
+            "color_overlay": "#000000",
+            "overlay_opacity": 0
+          },
+          "blocks": {
+            "slide-content": {
+              "type": "slide-content",
+              "disabled": true,
+              "static": true,
+              "settings": {
+                "content_direction": "col",
+                "horizontal_alignment_flex_direction_column": "start",
+                "vertical_alignment_flex_direction_column": "center",
+                "gap": 12,
+                "width": "fit-content",
+                "custom_width": 51,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "height": "fill",
+                "custom_height": 100,
+                "padding-block-start": 60,
+                "padding-block-end": 30,
+                "padding-inline-start": 56,
+                "padding-inline-end": 30
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": []
         }
       },
       "block_order": [
         "slide_image_8VyHWz",
         "slide_image_3qXe8e",
-        "slide-1"
+        "slide-1",
+        "slide_image_EcacQM"
       ],
       "settings": {
         "autoplay": true,

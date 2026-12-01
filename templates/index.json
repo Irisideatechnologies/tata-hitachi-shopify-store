@@ -743,6 +743,7 @@
         "product_qe7hjD",
         "product_cKMmPX"
       ],
+      "disabled": true,
       "name": "t:sections.lookbook.name",
       "settings": {
         "image": "shopify://shop_images/THCM_Banner_Website_Cart.png",

@@ -33,7 +33,7 @@
       "settings": {
         "transparent_header": false,
         "show_image": true,
-        "image": "shopify://shop_images/THCM_Banner_Website_Scale_Models_2.png",
+        "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
         "image_height": "400px",
         "content_position": "md:items-start md:justify-center",
         "text_alignment": "center",
@@ -129,7 +129,7 @@
         "collection_f3jrBN": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-backhoe-loader",
+            "collection": "office-essentials-backpack",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -141,7 +141,7 @@
         "collection_dkDwHp": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-dump-truck",
+            "collection": "office-essentials-laptop-sleeve",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -153,7 +153,7 @@
         "collection_CNitXV": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-excavator",
+            "collection": "office-essentials-mouse-pad",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -165,19 +165,7 @@
         "collection_8i6xGB": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-wheel-loader",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_YzaxFH": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-model-toy",
+            "collection": "office-essentials-lunch-box",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -191,8 +179,7 @@
         "collection_f3jrBN",
         "collection_dkDwHp",
         "collection_CNitXV",
-        "collection_8i6xGB",
-        "collection_YzaxFH"
+        "collection_8i6xGB"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

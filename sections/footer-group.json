@@ -78,8 +78,8 @@
         "show_social": true,
         "enable_follow_on_shop": false,
         "color_scheme": "scheme-2",
-        "padding_top": 90,
-        "padding_bottom": 72,
+        "padding_top": 50,
+        "padding_bottom": 50,
         "full_width": false,
         "enable_parallax": false
       }

@@ -56,7 +56,7 @@
     "inputs_border_opacity": 65,
     "card_style": "card",
     "card_text_alignment": "center",
-    "card_border_thickness": 0,
+    "card_border_thickness": 1,
     "card_border_opacity": 30,
     "card_shadow_opacity": 0,
     "card_shadow_horizontal_offset": 0,

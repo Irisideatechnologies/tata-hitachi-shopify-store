@@ -70,7 +70,7 @@
       "custom_css": [],
       "settings": {
         "invert_newsletter_others": false,
-        "enable_newsletter": true,
+        "enable_newsletter": false,
         "newsletter_heading": "Let’s get in touch",
         "newsletter_heading_size": "md:title-sm",
         "newsletter_text": "",
@@ -90,7 +90,7 @@
       "settings": {
         "enable_language_selector": true,
         "enable_country_selector": true,
-        "show_payment_icons": true,
+        "show_payment_icons": false,
         "monochrome_payment_icons": false,
         "show_copyright": true,
         "copyright_text": "",

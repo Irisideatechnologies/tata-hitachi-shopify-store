@@ -183,6 +183,12 @@
         "slide-1",
         "slide_image_EcacQM"
       ],
+      "custom_css": [
+        ".banner{position:relative;height:auto!important;padding:0!important;aspect-ratio:1920/700}",
+        ".banner__media{position:absolute!important;inset:0;height:100%!important}",
+        ".banner__media img{object-fit:contain!important}",
+        "@media(max-width:767px){.banner{aspect-ratio:750/1000}}"
+      ],
       "settings": {
         "autoplay": true,
         "autoplay_speed": 3,

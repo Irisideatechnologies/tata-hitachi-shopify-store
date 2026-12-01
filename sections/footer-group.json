@@ -67,7 +67,10 @@
         "link_list-2",
         "link_list-1"
       ],
-      "custom_css": [],
+      "custom_css": [
+        "@media(min-width:768px){.footer__accordions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:32px!important;align-items:start}.footer__accordions>*{width:auto!important;min-width:0}}",
+        "@media(min-width:1024px){.footer__accordions{grid-template-columns:1.4fr repeat(3,minmax(0,1fr))!important}}"
+      ],
       "settings": {
         "invert_newsletter_others": false,
         "enable_newsletter": false,

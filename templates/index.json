@@ -58,7 +58,7 @@
           "name": "t:blocks.image-slide.name",
           "settings": {
             "image": "shopify://shop_images/THCM_Website_Banner_Range_of_Products.jpg",
-            "aspect_ratio": "landscape",
+            "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,
@@ -184,11 +184,11 @@
         "slide_image_EcacQM"
       ],
       "custom_css": [
-        ".banner:not(.flickity-cell){position:relative}",
-        ".banner{height:auto!important;padding:0!important;aspect-ratio:1920/700}",
-        ".banner__media{position:absolute!important;inset:0;height:100%!important}",
-        ".banner__media img{object-fit:contain!important}",
-        "@media(max-width:767px){.banner{aspect-ratio:750/1000}}"
+        ".banner:not(.flickity-cell) {position: relative;}",
+        ".banner {height: auto !important; padding: 0 !important; aspect-ratio: 1920/700;}",
+        ".banner__media {position: absolute !important; inset: 0; height: 100% !important;}",
+        ".banner__media img {object-fit: contain !important;}",
+        "@media (max-width: 767px) {.banner {aspect-ratio: 750/1000; }}"
       ],
       "settings": {
         "autoplay": true,

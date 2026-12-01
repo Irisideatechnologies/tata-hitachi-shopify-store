@@ -129,7 +129,7 @@
         "collection_f3jrBN": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-backhoe-loader",
+            "collection": "drinkware-lunch-box-bottle",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -141,7 +141,7 @@
         "collection_dkDwHp": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-dump-truck",
+            "collection": "drinkware-lunch-box-lunch-box",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -153,31 +153,7 @@
         "collection_CNitXV": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-excavator",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_8i6xGB": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-model-wheel-loader",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_YzaxFH": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-model-toy",
+            "collection": "drinkware-lunch-box-mug",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -190,9 +166,7 @@
       "block_order": [
         "collection_f3jrBN",
         "collection_dkDwHp",
-        "collection_CNitXV",
-        "collection_8i6xGB",
-        "collection_YzaxFH"
+        "collection_CNitXV"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

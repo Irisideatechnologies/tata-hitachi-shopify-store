@@ -318,7 +318,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/WhatsApp_Image_2026-11-20_at_11.57.49_AM.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Kids",
@@ -396,10 +396,10 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/Apparel.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
-                "button_label": "Apparel",
+                "button_label": "Accessories",
                 "button_link": "shopify://collections/all",
                 "button_style": "link",
                 "button_external": false,

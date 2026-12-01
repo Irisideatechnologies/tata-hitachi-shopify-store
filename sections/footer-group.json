@@ -70,7 +70,7 @@
       "custom_css": [],
       "settings": {
         "invert_newsletter_others": false,
-        "enable_newsletter": false,
+        "enable_newsletter": true,
         "newsletter_heading": "Let’s get in touch",
         "newsletter_heading_size": "md:title-sm",
         "newsletter_text": "",

@@ -16,6 +16,7 @@
       "blocks": {
         "logo_social_nq6djg": {
           "type": "logo_social",
+          "disabled": true,
           "settings": {
             "logo": "shopify://shop_images/Tata_Hitachi_Composite_Logo.png",
             "logo_height": 50,
@@ -66,6 +67,7 @@
         "link_list-1",
         "link_list-2"
       ],
+      "custom_css": [],
       "settings": {
         "invert_newsletter_others": false,
         "enable_newsletter": false,
@@ -84,6 +86,7 @@
     },
     "footer-copyright": {
       "type": "footer-copyright",
+      "disabled": true,
       "settings": {
         "enable_language_selector": true,
         "enable_country_selector": true,

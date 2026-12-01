@@ -659,7 +659,10 @@
   },
   "platform_customizations": {
     "custom_css": [
-      "/* .product-card {border: 1px solid;} */"
+      ".product-card__media {background: linear-gradient(#fff, #e8e8e8);}",
+      ".product-card__media .media {background: transparent;}",
+      ".product-card__media .media > img {mix-blend-mode: multiply;}",
+      ".product-card__title {font-weight: 700;}"
     ]
   }
 }

@@ -319,7 +319,7 @@
               "name": "t:blocks.image-card.name",
               "settings": {
                 "image": "shopify://shop_images/THCM_Website_Thumbnail_Scale_model.jpg",
-                "aspect_ratio": "square",
+                "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Kids",
                 "button_link": "shopify://collections/all",
@@ -328,7 +328,7 @@
                 "button_icon": false,
                 "button_icon_only": false,
                 "aspect_ratio_mobile": "adapt",
-                "width": "fill",
+                "width": "fit-content",
                 "custom_width": 100,
                 "width_mobile": "fit-content",
                 "custom_width_mobile": 100,

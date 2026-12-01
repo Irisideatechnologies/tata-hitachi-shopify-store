@@ -166,6 +166,7 @@
           "type": "collection",
           "settings": {
             "collection": "office-essentials-lunch-box",
+            "image": "shopify://shop_images/THCM_Website_Thumbnail_Souvenir_and_Accessories.jpg",
             "title": "",
             "description": "",
             "overlay_content": false,

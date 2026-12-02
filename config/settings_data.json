@@ -85,7 +85,7 @@
     "product_icon_list": false,
     "product_icon_list_carousel": true,
     "product_disable_collection_portion": false,
-    "cart_type": "drawer",
+    "cart_type": "page",
     "cart_icon": "bag",
     "enable_search": true,
     "predictive_search_enabled": true,

@@ -32,10 +32,22 @@
       <input class="map-login__input" id="map-reset-email" type="email" autocomplete="email" required>
 
       <label class="map-login__label" for="map-reset-password">New password</label>
-      <input class="map-login__input" id="map-reset-password" type="password" autocomplete="new-password" required>
+      <div class="map-login__pass">
+        <input class="map-login__input" id="map-reset-password" type="password" autocomplete="new-password" required>
+        <button class="map-login__eye" id="map-reset-password-eye" type="button" aria-label="Show password" aria-pressed="false">
+          <svg class="map-login__eye-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="map-login__eye-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24M1 1l22 22"/></svg>
+        </button>
+      </div>
 
       <label class="map-login__label" for="map-reset-confirm">Confirm password</label>
-      <input class="map-login__input" id="map-reset-confirm" type="password" autocomplete="new-password" required>
+      <div class="map-login__pass">
+        <input class="map-login__input" id="map-reset-confirm" type="password" autocomplete="new-password" required>
+        <button class="map-login__eye" id="map-reset-confirm-eye" type="button" aria-label="Show password" aria-pressed="false">
+          <svg class="map-login__eye-on" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          <svg class="map-login__eye-off" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24M1 1l22 22"/></svg>
+        </button>
+      </div>
 
       <p class="map-login__error" id="map-reset-error" role="alert" aria-live="polite" hidden></p>
       <p class="map-login__success" id="map-reset-success" hidden></p>
@@ -93,11 +105,14 @@
         var passInput = document.getElementById('map-login-password');
         var errorBox = document.getElementById('map-login-error');
         var button = document.getElementById('map-login-submit');
+        var loginEye = document.getElementById('map-login-eye');
         var forgotLink = document.getElementById('map-forgot-link');
         var resetForm = document.getElementById('map-reset-form');
         var resetEmail = document.getElementById('map-reset-email');
         var resetPassword = document.getElementById('map-reset-password');
         var resetConfirm = document.getElementById('map-reset-confirm');
+        var resetPasswordEye = document.getElementById('map-reset-password-eye');
+        var resetConfirmEye = document.getElementById('map-reset-confirm-eye');
         var resetError = document.getElementById('map-reset-error');
         var resetSuccess = document.getElementById('map-reset-success');
         var resetSubmitButton = document.getElementById('map-reset-submit');
@@ -179,14 +194,20 @@
       }
         });
 
-        var eye = document.getElementById('map-login-eye');
-        eye.addEventListener('click', function () {
-      var show = passInput.type === 'password';
-      passInput.type = show ? 'text' : 'password';
-      eye.setAttribute('aria-pressed', show);
-      eye.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
-      eye.classList.toggle('is-visible', show);
-        });
+        function bindPasswordEye(eye, input) {
+          if (!eye || !input) return;
+          eye.addEventListener('click', function () {
+            var show = input.type === 'password';
+            input.type = show ? 'text' : 'password';
+            eye.setAttribute('aria-pressed', show);
+            eye.setAttribute('aria-label', show ? 'Hide password' : 'Show password');
+            eye.classList.toggle('is-visible', show);
+          });
+        }
+
+        bindPasswordEye(loginEye, passInput);
+        bindPasswordEye(resetPasswordEye, resetPassword);
+        bindPasswordEye(resetConfirmEye, resetConfirm);
 
         function showError(msg) {
           errorBox.textContent = msg;
@@ -201,7 +222,7 @@
           button.setAttribute('aria-busy', loading ? 'true' : 'false');
           form.setAttribute('aria-busy', loading ? 'true' : 'false');
           [idInput, passInput].forEach(function (input) { input.disabled = loading; });
-          if (eye) eye.disabled = loading;
+          if (loginEye) loginEye.disabled = loading;
           forgotLink.disabled = loading;
         }
 

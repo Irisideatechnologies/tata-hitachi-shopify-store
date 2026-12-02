@@ -84,9 +84,12 @@
   .mae__search { width: 100%; max-width: 420px; margin-bottom: 16px; }
   .mae-input { width: 100%; box-sizing: border-box; padding: 10px 12px; font: inherit; color: inherit; background: transparent; border: 1px solid rgba(128,128,128,.5); border-radius: 8px; }
   .mae-input:focus { outline: 2px solid currentColor; outline-offset: 1px; }
-  .mae-btn { padding: 9px 16px; font: inherit; font-size: 14px; color: inherit; background: transparent; border: 1px solid rgba(128,128,128,.6); border-radius: 8px; cursor: pointer; }
+  .mae-btn { position: relative; overflow: hidden; isolation: isolate; padding: 9px 16px; font: inherit; font-size: 14px; color: inherit; background: transparent; border: 1px solid rgba(128,128,128,.6); border-radius: 8px; cursor: pointer; }
+  .mae-btn::before, .mae-btn::after, .mae-dialog button::before, .mae-dialog button::after { content: none !important; display: none !important; }
+  .mae-btn:hover, .mae-btn:focus, .mae-btn:active { transform: none; box-shadow: none; }
   .mae-btn:disabled { opacity: .45; cursor: not-allowed; }
   .mae-btn--primary { background: #111; color: #fff; border-color: #111; }
+  .mae-btn--primary:hover:not(:disabled), .mae-btn--primary:focus-visible { background: #333; border-color: #333; color: #fff; }
   .mae-btn--danger { background: #c62828; color: #fff; border-color: #c62828; }
   .mae-btn--danger:hover, .mae-btn--danger:focus-visible { background: #c62828; color: #fff; border-color: #c62828; }
   .mae-btn--sm { padding: 5px 10px; font-size: 13px; }

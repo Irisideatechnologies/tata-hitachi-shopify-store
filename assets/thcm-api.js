@@ -11,7 +11,7 @@
       var hints = window.THCM_LOADER ? window.THCM_LOADER.headers(options) : {};
       Object.keys(hints).forEach(function (k) { headers[k] = hints[k]; });
 
-      if (window.MAP_API_KEY) headers['x-api-key'] = window.MAP_API_KEY;
+      if (kind === 'key' && window.MAP_API_KEY) headers['x-api-key'] = window.MAP_API_KEY;
       if (kind === 'key') {
         headers['accept'] = 'application/json, text/plain, */*';
       }
@@ -40,7 +40,7 @@
               var authMessage = String((json && json.message) || '').toLowerCase();
               var tokenRejected = /authentication required|invalid or expired token|token expired|invalid token|jwt/i.test(authMessage);
               console.error('THCM_API: 401 on ' + method + ' ' + path + (authMessage ? ' (' + authMessage + ')' : ''));
-              if (tokenRejected && window.MAP_AUTH) {
+              if (kind === 'jwt' && window.MAP_AUTH) {
                 window.MAP_AUTH.logout();
                 throw { handled: true, status: 401 };
               }

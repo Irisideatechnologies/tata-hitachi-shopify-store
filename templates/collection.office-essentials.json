@@ -34,7 +34,7 @@
         "transparent_header": false,
         "show_image": true,
         "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
-        "image_height": "adapt",
+        "image_height": "400px",
         "content_position": "md:items-start md:justify-center",
         "text_alignment": "center",
         "image_height_mobile": "auto",

@@ -8710,6 +8710,8 @@ button:is([is=media-lightbox-button], [is=media-hover-button]):focus-visible {
 }
 .header__icons {
   grid-area: icons;
+  position: relative;
+  z-index: 25;
 }
 .header__icons--start {
   display: none;
@@ -10108,7 +10110,36 @@ button:is([is=media-lightbox-button], [is=media-hover-button]):focus-visible {
   }
 }
 .menu-drawer .drawer__footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--sp-4);
+  box-sizing: border-box;
+  width: 100%;
   padding: var(--sp-5);
+  padding-block-end: calc(var(--sp-5) + env(safe-area-inset-bottom));
+}
+.menu-drawer .drawer__footer-bottom > .mem-drawer,
+.menu-drawer .drawer__footer-bottom > shopify-account,
+.menu-drawer .drawer__footer-bottom > ul {
+  width: 100%;
+  flex: 0 0 auto;
+}
+.menu-drawer .drawer__footer-bottom > ul {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--sp-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu-drawer .drawer__footer-bottom > ul .social_platform {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
 }
 .menu-drawer .drawer__footer-bottom .button {
   font-size: var(--text-sm);

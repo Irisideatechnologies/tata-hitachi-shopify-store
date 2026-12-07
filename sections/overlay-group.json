@@ -21,7 +21,7 @@
         "show_view_cart_button": true,
         "show_checkout_button": true,
         "color_scheme": "scheme-3",
-        "show_free_shipping_bar": true,
+        "show_free_shipping_bar": false,
         "free_shipping_minimum_amount": "1000",
         "cart_recommendations_enabled": true,
         "cart_recommendations_heading": "You may also like",

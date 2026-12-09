@@ -418,6 +418,11 @@ footer {
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
+.thcm .thcm-btn::before,
+.thcm .thcm-btn::after {
+  content: none !important;
+}
+
 .thcm-btn:disabled {
   opacity: 0.5;
   cursor: not-allowed;

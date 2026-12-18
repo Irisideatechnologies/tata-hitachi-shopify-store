@@ -89,6 +89,31 @@
                       {%- endunless -%}
                     </h1>
                   {%- when 'breadcrumb' -%}
+                    {% comment %} testcode 
+                      {% endcomment %}
+                       {%- liquid
+  assign bc_menu = linklists['new-menu']
+  assign bc_parent_title = blank
+  assign bc_parent_url = blank
+  assign bc_is_top = false
+  for top in bc_menu.links
+    if top.type == 'collection_link' and top.object.handle == collection.handle
+      assign bc_is_top = true
+      break
+    endif
+    for child in top.links
+      if child.type == 'collection_link' and child.object.handle == collection.handle
+        assign bc_parent_title = top.title
+        assign bc_parent_url = top.url
+        break
+      endif
+    endfor
+    if bc_parent_title != blank
+      break
+    endif
+  endfor
+-%}
+{% comment %} test end {% endcomment %}
                     <animate-element data-animate="fade-up" data-animate-delay="{{ delay | times: 250 }}" class="block" {{ block.shopify_attributes }}>
                       <nav class="breadcrumb" role="navigation" aria-label="breadcrumbs">
                         <ul class="inline-flex gap-4 md:gap-6">

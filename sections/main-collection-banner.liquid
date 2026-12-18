@@ -122,11 +122,20 @@
                               {%- render 'icon', icon: 'home', size: 'sm' -%}
                             </a>
                           </li>
-                          {%- if block.settings.show_collections_link -%}
+                          {% comment %} {%- if block.settings.show_collections_link -%}
                             <li class="flex items-center gap-4 md:gap-6">
                               <a class="block" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
                             </li>
-                          {%- endif -%}
+                          {%- endif -%} {% endcomment %}
+                           {%- if bc_parent_title != blank -%}
+  <li class="flex items-center gap-4 md:gap-6">
+    <a class="block" href="{{ bc_parent_url }}">{{ bc_parent_title }}</a>
+  </li>
+{%- elsif bc_is_top != true and block.settings.show_collections_link -%}
+  <li class="flex items-center gap-4 md:gap-6">
+    <a class="block" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
+  </li>
+{%- endif -%}
                           {%- if block.settings.show_collection_title -%}
                             <li class="flex items-center gap-4 md:gap-6">{{ collection.title }}</li>
                           {%- endif -%}

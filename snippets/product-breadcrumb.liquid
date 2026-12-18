@@ -1,4 +1,4 @@
-{%- doc -%}
+{% comment %} {%- doc -%}
   Renders hierarchical breadcrumb navigation for product pages with desktop-only display.
 
   Creates a structured navigation path showing the product's location within the site hierarchy.
@@ -34,6 +34,153 @@
       -%}
       <a class="reversed-link" href="{{ collection.url }}">{{ collection.title }}</a>
     </li>
+    {%- if block.settings.show_product_title -%}
+      <li class="flex items-center gap-4 md:gap-6">{{ product.title }}</li>
+    {%- endif -%}
+  </ul>
+</nav> {% endcomment %}
+
+
+
+
+{%- doc -%}
+  Renders hierarchical breadcrumb navigation for product pages with desktop-only display.
+
+  Creates a structured navigation path showing the product's location within the site hierarchy.
+
+  @param {object} product - Shopify product object for current page
+  @param {object} block - Section block containing settings and Shopify attributes
+  @param {object} [collection] - Specific collection context (auto-detected if omitted)
+
+  @example
+  {% render 'product-breadcrumb',
+     product: product,
+     block: block
+  %}
+{%- enddoc -%}
+
+{% comment %} ===== OLD VERSION (backup, do not delete) =====
+<nav class="product__breadcrumb breadcrumb hidden lg:flex" role="navigation" aria-label="breadcrumbs" {{ block.shopify_attributes }}>
+  <ul class="inline-flex gap-4 md:gap-6">
+    <li class="flex items-center gap-4 md:gap-6">
+      <a class="block" href="{{ routes.root_url }}" title="{{ 'general.breadcrumbs.home_link_title' | t | escape }}">
+        {%- render 'icon', icon: 'home', size: 'sm' -%}
+      </a>
+    </li>
+    {%- if block.settings.show_collections_link -%}
+      <li class="flex items-center gap-4 md:gap-6">
+        <a class="reversed-link" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
+      </li>
+    {%- endif -%}
+    <li class="flex items-center gap-4 md:gap-6">
+      {%- liquid
+        if collection == blank
+          assign collection = product.collections | first
+        endif
+      -%}
+      <a class="reversed-link" href="{{ collection.url }}">{{ collection.title }}</a>
+    </li>
+    {%- if block.settings.show_product_title -%}
+      <li class="flex items-center gap-4 md:gap-6">{{ product.title }}</li>
+    {%- endif -%}
+  </ul>
+</nav>
+===== END OLD VERSION ===== {% endcomment %}
+
+{% comment %} ===== NEW VERSION: menu-based breadcrumb (new-menu) ===== {% endcomment %}
+{%- liquid
+  assign bc_menu = linklists['new-menu']
+  assign bc_found = false
+  assign bc_top_found = false
+  assign bc_parent_title = blank
+  assign bc_parent_url = blank
+  assign bc_child_title = blank
+  assign bc_child_url = blank
+  assign bc_top_title = blank
+  assign bc_top_url = blank
+
+  for c in product.collections
+    if collection != blank and c.handle != collection.handle
+      continue
+    endif
+    for top in bc_menu.links
+      for child in top.links
+        if child.type == 'collection_link' and child.object.handle == c.handle
+          assign bc_found = true
+          assign bc_parent_title = top.title
+          assign bc_parent_url = top.url
+          assign bc_child_title = c.title
+          assign bc_child_url = c.url
+          break
+        endif
+      endfor
+      if bc_found
+        break
+      endif
+    endfor
+    if bc_found
+      break
+    endif
+  endfor
+
+  if bc_found == false
+    for c in product.collections
+      if collection != blank and c.handle != collection.handle
+        continue
+      endif
+      for top in bc_menu.links
+        if top.type == 'collection_link' and top.object.handle == c.handle
+          assign bc_top_found = true
+          assign bc_top_title = c.title
+          assign bc_top_url = c.url
+          break
+        endif
+      endfor
+      if bc_top_found
+        break
+      endif
+    endfor
+  endif
+
+  if collection == blank
+    assign collection = product.collections | first
+  endif
+-%}
+
+<nav class="product__breadcrumb breadcrumb hidden lg:flex" role="navigation" aria-label="breadcrumbs" {{ block.shopify_attributes }}>
+  <ul class="inline-flex gap-4 md:gap-6">
+    <li class="flex items-center gap-4 md:gap-6">
+      <a class="block" href="{{ routes.root_url }}" title="{{ 'general.breadcrumbs.home_link_title' | t | escape }}">
+        {%- render 'icon', icon: 'home', size: 'sm' -%}
+      </a>
+    </li>
+
+    {%- if bc_found -%}
+      <li class="flex items-center gap-4 md:gap-6">
+        <a class="reversed-link" href="{{ bc_parent_url }}">{{ bc_parent_title }}</a>
+      </li>
+      <li class="flex items-center gap-4 md:gap-6">
+        <a class="reversed-link" href="{{ bc_child_url }}">{{ bc_child_title }}</a>
+      </li>
+
+    {%- elsif bc_top_found -%}
+      <li class="flex items-center gap-4 md:gap-6">
+        <a class="reversed-link" href="{{ bc_top_url }}">{{ bc_top_title }}</a>
+      </li>
+
+    {%- else -%}
+      {%- if block.settings.show_collections_link -%}
+        <li class="flex items-center gap-4 md:gap-6">
+          <a class="reversed-link" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
+        </li>
+      {%- endif -%}
+      {%- if collection != blank -%}
+        <li class="flex items-center gap-4 md:gap-6">
+          <a class="reversed-link" href="{{ collection.url }}">{{ collection.title }}</a>
+        </li>
+      {%- endif -%}
+    {%- endif -%}
+
     {%- if block.settings.show_product_title -%}
       <li class="flex items-center gap-4 md:gap-6">{{ product.title }}</li>
     {%- endif -%}

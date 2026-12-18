@@ -127,6 +127,7 @@
                               <a class="block" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
                             </li>
                           {%- endif -%} {% endcomment %}
+                           {% comment %} test {% endcomment %}
                            {%- if bc_parent_title != blank -%}
   <li class="flex items-center gap-4 md:gap-6">
     <a class="block" href="{{ bc_parent_url }}">{{ bc_parent_title }}</a>
@@ -136,6 +137,7 @@
     <a class="block" href="{{ routes.collections_url }}">{{ 'general.breadcrumbs.collections' | t }}</a>
   </li>
 {%- endif -%}
+{% comment %} test {% endcomment %}
                           {%- if block.settings.show_collection_title -%}
                             <li class="flex items-center gap-4 md:gap-6">{{ collection.title }}</li>
                           {%- endif -%}

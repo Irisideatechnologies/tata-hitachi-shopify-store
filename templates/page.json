@@ -24,6 +24,18 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_DYpFDi": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-duffle-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_i9ekwh": {
           "type": "collection",
           "settings": {
@@ -110,6 +122,7 @@
         }
       },
       "block_order": [
+        "collection_DYpFDi",
         "collection_i9ekwh",
         "collection_TT9eXB",
         "collection_xUz8F6",

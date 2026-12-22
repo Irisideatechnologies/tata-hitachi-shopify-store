@@ -138,10 +138,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_dkDwHp": {
+        "collection_4bq6Va": {
           "type": "collection",
           "settings": {
-            "collection": "drinkware-lunch-box-lunch-box",
+            "collection": "office-essentials-lunch-box",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -165,7 +165,7 @@
       },
       "block_order": [
         "collection_f3jrBN",
-        "collection_dkDwHp",
+        "collection_4bq6Va",
         "collection_CNitXV"
       ],
       "name": "t:sections.collection-list.name",

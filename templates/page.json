@@ -24,10 +24,10 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_DYpFDi": {
+        "collection_78i6Aw": {
           "type": "collection",
           "settings": {
-            "collection": "travel-duffle-bag",
+            "collection": "office-essentials-lunch-box",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -36,10 +36,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_i9ekwh": {
+        "collection_txmftx": {
           "type": "collection",
           "settings": {
-            "collection": "souvenirs-accessories-luggage-tag",
+            "collection": "drinkware-lunch-box-bottle",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -48,70 +48,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_TT9eXB": {
+        "collection_9Ec4XR": {
           "type": "collection",
           "settings": {
-            "collection": "travel-umbrella",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_xUz8F6": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-sling-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_gcHq8w": {
-          "type": "collection",
-          "settings": {
-            "collection": "office-essentials-backpack",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_VPDJJf": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-foldable-utility-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_XdXmDU": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-neck-pillow",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_JbYiiE": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-travel-organizer",
+            "collection": "drinkware-lunch-box-mug",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -122,14 +62,9 @@
         }
       },
       "block_order": [
-        "collection_DYpFDi",
-        "collection_i9ekwh",
-        "collection_TT9eXB",
-        "collection_xUz8F6",
-        "collection_gcHq8w",
-        "collection_VPDJJf",
-        "collection_XdXmDU",
-        "collection_JbYiiE"
+        "collection_78i6Aw",
+        "collection_txmftx",
+        "collection_9Ec4XR"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

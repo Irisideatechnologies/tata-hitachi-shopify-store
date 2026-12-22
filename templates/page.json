@@ -24,6 +24,18 @@
     "collection_list_HMRMrh": {
       "type": "collection-list",
       "blocks": {
+        "collection_QcKVE8": {
+          "type": "collection",
+          "settings": {
+            "collection": "scale-model-toy",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 0
+          }
+        },
         "collection_BE8mqg": {
           "type": "collection",
           "settings": {
@@ -74,6 +86,7 @@
         }
       },
       "block_order": [
+        "collection_QcKVE8",
         "collection_BE8mqg",
         "collection_8RTaTL",
         "collection_nbiAe6",

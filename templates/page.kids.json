@@ -24,10 +24,34 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_9f6J3q": {
+          "type": "collection",
+          "settings": {
+            "collection": "scale-model-toy",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_N4RPpz": {
+          "type": "collection",
+          "settings": {
+            "collection": "souvenirs-accessories-sticker-set",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_kFpGhV": {
           "type": "collection",
           "settings": {
-            "collection": "travel-sling-bag",
+            "collection": "kids-kids-cap",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -39,7 +63,7 @@
         "collection_HgqngA": {
           "type": "collection",
           "settings": {
-            "collection": "travel-duffle-bag",
+            "collection": "kids-kids-t-shirt",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -48,10 +72,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_FxzA4V": {
+        "collection_pGNyFi": {
           "type": "collection",
           "settings": {
-            "collection": "travel-umbrella",
+            "collection": "kids-football",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -60,46 +84,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_UcDy6P": {
+        "collection_Ryc8aT": {
           "type": "collection",
           "settings": {
-            "collection": "travel-foldable-utility-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_HNidwK": {
-          "type": "collection",
-          "settings": {
-            "collection": "office-essentials-backpack",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_78i6Aw": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-travel-organizer",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_txmftx": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-neck-pillow",
+            "collection": "kids-colouring-book",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -110,13 +98,12 @@
         }
       },
       "block_order": [
+        "collection_9f6J3q",
+        "collection_N4RPpz",
         "collection_kFpGhV",
         "collection_HgqngA",
-        "collection_FxzA4V",
-        "collection_UcDy6P",
-        "collection_HNidwK",
-        "collection_78i6Aw",
-        "collection_txmftx"
+        "collection_pGNyFi",
+        "collection_Ryc8aT"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

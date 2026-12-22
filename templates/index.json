@@ -16,7 +16,7 @@
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
           "settings": {
-            "image": "shopify://shop_images/THCM_Website_Banner_Cart.jpg",
+            "image": "shopify://shop_images/Gemini_Generated_Image_c74417091695bdfe.png",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
@@ -252,7 +252,6 @@
         "column_j7rwGm",
         "column_BKMtrh"
       ],
-      "disabled": true,
       "name": "t:sections.multicolumn-with-icons.name",
       "settings": {
         "style": "with-border",
@@ -533,11 +532,69 @@
                 "border_radius": 20
               },
               "blocks": {}
+            },
+            "image_card_XP3jRn": {
+              "type": "image-card",
+              "name": "t:blocks.image-card.name",
+              "settings": {
+                "image": "shopify://shop_images/Banners_Kids_2460_x_1140px.jpg_1.jpg",
+                "aspect_ratio": "adapt",
+                "button_alignment": "left",
+                "button_label": "Kids",
+                "button_link": "shopify://collections/kids-categories",
+                "button_style": "link",
+                "button_external": false,
+                "button_icon": false,
+                "button_icon_only": false,
+                "aspect_ratio_mobile": "adapt",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "color_scheme": "",
+                "color_overlay": "#000000",
+                "overlay_opacity": 0,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 20
+              },
+              "blocks": {}
+            },
+            "image_card_z3gHUf": {
+              "type": "image-card",
+              "name": "t:blocks.image-card.name",
+              "settings": {
+                "image": "shopify://shop_images/Banners_Kids_2460_x_1140px.jpg_1.jpg",
+                "aspect_ratio": "adapt",
+                "button_alignment": "left",
+                "button_label": "Kids",
+                "button_link": "shopify://collections/kids-categories",
+                "button_style": "link",
+                "button_external": false,
+                "button_icon": false,
+                "button_icon_only": false,
+                "aspect_ratio_mobile": "adapt",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "color_scheme": "",
+                "color_overlay": "#000000",
+                "overlay_opacity": 0,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 20
+              },
+              "blocks": {}
             }
           },
           "block_order": [
             "image_card_dLhxHy",
-            "image_card_jHNxDn"
+            "image_card_jHNxDn",
+            "image_card_XP3jRn",
+            "image_card_z3gHUf"
           ]
         }
       },

@@ -59,12 +59,25 @@
             "color_overlay": "#000000",
             "overlay_opacity": 30
           }
+        },
+        "collection_LDJpmT": {
+          "type": "collection",
+          "settings": {
+            "collection": "scale-model-dump-truck",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
         }
       },
       "block_order": [
         "collection_BE8mqg",
         "collection_8RTaTL",
-        "collection_nbiAe6"
+        "collection_nbiAe6",
+        "collection_LDJpmT"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

@@ -24,58 +24,10 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_kFpGhV": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-sling-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_HgqngA": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-duffle-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_FxzA4V": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-umbrella",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_UcDy6P": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-foldable-utility-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
         "collection_HNidwK": {
           "type": "collection",
           "settings": {
-            "collection": "office-essentials-backpack",
+            "collection": "drinkware-lunch-box-mug",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -87,7 +39,7 @@
         "collection_78i6Aw": {
           "type": "collection",
           "settings": {
-            "collection": "travel-travel-organizer",
+            "collection": "office-essentials-lunch-box",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -99,7 +51,7 @@
         "collection_txmftx": {
           "type": "collection",
           "settings": {
-            "collection": "travel-neck-pillow",
+            "collection": "drinkware-lunch-box-bottle",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -110,10 +62,6 @@
         }
       },
       "block_order": [
-        "collection_kFpGhV",
-        "collection_HgqngA",
-        "collection_FxzA4V",
-        "collection_UcDy6P",
         "collection_HNidwK",
         "collection_78i6Aw",
         "collection_txmftx"

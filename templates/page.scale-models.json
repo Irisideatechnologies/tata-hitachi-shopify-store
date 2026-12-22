@@ -1,0 +1,149 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "settings": {
+        "heading_size": "title-xl tracking-heading",
+        "heading_alignment": "text-left",
+        "heading_tag": "h1",
+        "text_size": "text-base",
+        "padding_top": 72,
+        "padding_bottom": 120,
+        "narrow": true
+      }
+    },
+    "collection_list_HfnKCE": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_kFpGhV": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-sling-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_HgqngA": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-duffle-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_FxzA4V": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-umbrella",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_UcDy6P": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-foldable-utility-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_HNidwK": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-essentials-backpack",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_78i6Aw": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-travel-organizer",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_txmftx": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-neck-pillow",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "collection_kFpGhV",
+        "collection_HgqngA",
+        "collection_FxzA4V",
+        "collection_UcDy6P",
+        "collection_HNidwK",
+        "collection_78i6Aw",
+        "collection_txmftx"
+      ],
+      "name": "t:sections.collection-list.name",
+      "settings": {
+        "card_style": "card",
+        "image_type": "collection",
+        "image_ratio": "square",
+        "show_products_count": false,
+        "show_view_all": false,
+        "columns": 4,
+        "carousel_on_desktop": true,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "heading": "Collections",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "color_scheme": "",
+        "padding_top": 90,
+        "padding_bottom": 90,
+        "full_width": false
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "collection_list_HfnKCE"
+  ]
+}

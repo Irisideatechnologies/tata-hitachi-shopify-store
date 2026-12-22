@@ -24,6 +24,30 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_xUz8F6": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-sling-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_gcHq8w": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-essentials-backpack",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_VPDJJf": {
           "type": "collection",
           "settings": {
@@ -62,6 +86,8 @@
         }
       },
       "block_order": [
+        "collection_xUz8F6",
+        "collection_gcHq8w",
         "collection_VPDJJf",
         "collection_XdXmDU",
         "collection_JbYiiE"

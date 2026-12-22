@@ -21,25 +21,13 @@
         "narrow": true
       }
     },
-    "collection_list_HMRMrh": {
+    "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_QcKVE8": {
+        "collection_iCcnAU": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-toy",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "collection_BE8mqg": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-model-backhoe-loader",
+            "collection": "kids-kids-cap",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -48,10 +36,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_8RTaTL": {
+        "collection_MiHDpN": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-excavator",
+            "collection": "",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -60,22 +48,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_nbiAe6": {
+        "collection_M3YDhc": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-wheel-loader",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_LDJpmT": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-model-dump-truck",
+            "collection": "",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -86,11 +62,9 @@
         }
       },
       "block_order": [
-        "collection_QcKVE8",
-        "collection_BE8mqg",
-        "collection_8RTaTL",
-        "collection_nbiAe6",
-        "collection_LDJpmT"
+        "collection_iCcnAU",
+        "collection_MiHDpN",
+        "collection_M3YDhc"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {
@@ -118,6 +92,6 @@
   },
   "order": [
     "main-page",
-    "collection_list_HMRMrh"
+    "collection_list_HfnKCE"
   ]
 }

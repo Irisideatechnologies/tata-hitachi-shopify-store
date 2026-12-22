@@ -794,6 +794,36 @@
         "padding_bottom": 90,
         "full_width": false
       }
+    },
+    "featured_collection_Yhyht9": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.name",
+      "settings": {
+        "collection": "",
+        "products": [
+          "zaxis-200-7-scale-20-ton",
+          "t-shirt-excavator-black",
+          "tomica-eh3500ac-iii",
+          "tata-hitachi-backpack",
+          "keychain-excavator"
+        ],
+        "product_limit": 6,
+        "columns": 4,
+        "carousel_on_desktop": true,
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "heading": "Featured collection",
+        "heading_size": "title-md",
+        "heading_alignment": "text-left md:items-end md:flex-row",
+        "heading_tag": "h2",
+        "subheading": "",
+        "description": "",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "full_width": false
+      }
     }
   },
   "order": [
@@ -801,6 +831,7 @@
     "multicolumn_with_icons_hkK7iY",
     "custom_section_ggk46J",
     "collection_list_nVNYjK",
-    "lookbook_Kz3PAH"
+    "lookbook_Kz3PAH",
+    "featured_collection_Yhyht9"
   ]
 }

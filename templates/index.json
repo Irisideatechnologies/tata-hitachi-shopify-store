@@ -651,6 +651,7 @@
         "collection_BtrwVP",
         "collection_H9rfXB"
       ],
+      "disabled": true,
       "name": "t:sections.collection-list.name",
       "settings": {
         "card_style": "card",

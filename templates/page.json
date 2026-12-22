@@ -24,6 +24,30 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_VPDJJf": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-foldable-utility-bag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_XdXmDU": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-neck-pillow",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_JbYiiE": {
           "type": "collection",
           "settings": {
@@ -38,6 +62,8 @@
         }
       },
       "block_order": [
+        "collection_VPDJJf",
+        "collection_XdXmDU",
         "collection_JbYiiE"
       ],
       "name": "t:sections.collection-list.name",

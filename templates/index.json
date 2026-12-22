@@ -191,9 +191,9 @@
         "@media (max-width: 767px) {.banner {aspect-ratio: 750/1000; }}"
       ],
       "settings": {
-        "autoplay": true,
+        "autoplay": false,
         "autoplay_speed": 3,
-        "show_navigation": false,
+        "show_navigation": true,
         "section_width": "full_width",
         "corner_radius": 20,
         "image_height": "adapt",

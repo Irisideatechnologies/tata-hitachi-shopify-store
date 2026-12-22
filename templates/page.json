@@ -24,70 +24,10 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_4CeKtU": {
+        "collection_JbYiiE": {
           "type": "collection",
           "settings": {
-            "collection": "scale-model-toy",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_NXMkfc": {
-          "type": "collection",
-          "settings": {
-            "collection": "souvenirs-accessories-sticker-set",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_LgwPW9": {
-          "type": "collection",
-          "settings": {
-            "collection": "kids-colouring-book",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_iCcnAU": {
-          "type": "collection",
-          "settings": {
-            "collection": "kids-kids-cap",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_MiHDpN": {
-          "type": "collection",
-          "settings": {
-            "collection": "kids-kids-t-shirt",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_M3YDhc": {
-          "type": "collection",
-          "settings": {
-            "collection": "kids-football",
+            "collection": "travel-travel-organizer",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -98,12 +38,7 @@
         }
       },
       "block_order": [
-        "collection_4CeKtU",
-        "collection_NXMkfc",
-        "collection_LgwPW9",
-        "collection_iCcnAU",
-        "collection_MiHDpN",
-        "collection_M3YDhc"
+        "collection_JbYiiE"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

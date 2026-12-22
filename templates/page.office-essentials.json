@@ -24,6 +24,42 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_aThRA7": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-essentials-laptop-sleeve",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_WAaFKV": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-essentials-lunch-box",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_9HVYTW": {
+          "type": "collection",
+          "settings": {
+            "collection": "office-essentials-mouse-pad",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_wLqrjT": {
           "type": "collection",
           "settings": {
@@ -38,6 +74,9 @@
         }
       },
       "block_order": [
+        "collection_aThRA7",
+        "collection_WAaFKV",
+        "collection_9HVYTW",
         "collection_wLqrjT"
       ],
       "name": "t:sections.collection-list.name",

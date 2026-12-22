@@ -51,7 +51,7 @@
         "collection_nbiAe6": {
           "type": "collection",
           "settings": {
-            "collection": "",
+            "collection": "scale-model-wheel-loader",
             "title": "",
             "description": "",
             "overlay_content": false,

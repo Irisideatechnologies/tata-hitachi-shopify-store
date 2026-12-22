@@ -24,6 +24,18 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_LgwPW9": {
+          "type": "collection",
+          "settings": {
+            "collection": "kids-colouring-book",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_iCcnAU": {
           "type": "collection",
           "settings": {
@@ -62,6 +74,7 @@
         }
       },
       "block_order": [
+        "collection_LgwPW9",
         "collection_iCcnAU",
         "collection_MiHDpN",
         "collection_M3YDhc"

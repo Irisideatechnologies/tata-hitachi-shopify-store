@@ -24,6 +24,18 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_TT9eXB": {
+          "type": "collection",
+          "settings": {
+            "collection": "travel-umbrella",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_xUz8F6": {
           "type": "collection",
           "settings": {
@@ -86,6 +98,7 @@
         }
       },
       "block_order": [
+        "collection_TT9eXB",
         "collection_xUz8F6",
         "collection_gcHq8w",
         "collection_VPDJJf",

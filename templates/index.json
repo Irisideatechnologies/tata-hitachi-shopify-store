@@ -580,101 +580,6 @@
         "hide_on_mobile": false
       }
     },
-    "collection_list_nVNYjK": {
-      "type": "collection-list",
-      "blocks": {
-        "collection_WPiacd": {
-          "type": "collection",
-          "settings": {
-            "collection": "clothing-cap",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#000000",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "collection_RDePUh": {
-          "type": "collection",
-          "settings": {
-            "collection": "mugs",
-            "title": "",
-            "description": "",
-            "overlay_content": true,
-            "color_text": "#131313",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "collection_JnxhgW": {
-          "type": "collection",
-          "settings": {
-            "collection": "keychains-badges",
-            "title": "",
-            "description": "",
-            "overlay_content": true,
-            "color_text": "#000000",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "collection_BtrwVP": {
-          "type": "collection",
-          "settings": {
-            "collection": "men-clothing",
-            "title": "",
-            "description": "",
-            "overlay_content": true,
-            "color_text": "#000000",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        },
-        "collection_H9rfXB": {
-          "type": "collection",
-          "settings": {
-            "collection": "scale-models",
-            "title": "",
-            "description": "",
-            "overlay_content": true,
-            "color_text": "#000000",
-            "color_overlay": "#000000",
-            "overlay_opacity": 0
-          }
-        }
-      },
-      "block_order": [
-        "collection_WPiacd",
-        "collection_RDePUh",
-        "collection_JnxhgW",
-        "collection_BtrwVP",
-        "collection_H9rfXB"
-      ],
-      "disabled": true,
-      "name": "t:sections.collection-list.name",
-      "settings": {
-        "card_style": "card",
-        "image_type": "collection",
-        "image_ratio": "adapt",
-        "show_products_count": true,
-        "show_view_all": false,
-        "columns": 4,
-        "carousel_on_desktop": true,
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
-        "heading": "Explore Our Collections",
-        "heading_size": "title-md",
-        "heading_alignment": "text-center md:items-center",
-        "heading_tag": "h2",
-        "subheading": "",
-        "description": "",
-        "color_scheme": "",
-        "padding_top": 90,
-        "padding_bottom": 90,
-        "full_width": false
-      }
-    },
     "lookbook_Kz3PAH": {
       "type": "lookbook",
       "blocks": {
@@ -757,7 +662,7 @@
         "show_view_all": false,
         "columns_mobile": "1",
         "swipe_on_mobile": true,
-        "heading": "Trending Products",
+        "heading": "Popular Products",
         "heading_size": "title-lg tracking-heading",
         "heading_alignment": "text-center md:items-center",
         "heading_tag": "h2",
@@ -774,7 +679,6 @@
     "slideshow",
     "multicolumn_with_icons_hkK7iY",
     "custom_section_ggk46J",
-    "collection_list_nVNYjK",
     "lookbook_Kz3PAH",
     "featured_collection_Yhyht9"
   ]

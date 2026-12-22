@@ -9,7 +9,7 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/Tata_Hitachi_Composite_Logo.png",
+    "logo": "shopify://shop_images/Tata_Hitachi_Sponsorship_logo.png",
     "white_logo": "",
     "logo_width": 200,
     "logo_mobile": "",
@@ -193,7 +193,7 @@
         "settings": {
           "color_text": "#181818",
           "color_background": "#ffffff",
-          "color_highlight": "#F36F21",
+          "color_highlight": "#f36f21",
           "color_keyboard_focus": "#0b61cd",
           "color_shadow": "#a8e8e2",
           "color_image_background": "#fafafa",
@@ -223,7 +223,7 @@
         "settings": {
           "color_text": "#ffffff",
           "color_background": "#181818",
-          "color_highlight": "#F36F21",
+          "color_highlight": "#f36f21",
           "color_keyboard_focus": "#0b61cd",
           "color_shadow": "#a8e8e2",
           "color_image_background": "#fafafa",
@@ -253,7 +253,7 @@
         "settings": {
           "color_text": "#181818",
           "color_background": "#ffffff",
-          "color_highlight": "#F36F21",
+          "color_highlight": "#f36f21",
           "color_keyboard_focus": "#0b61cd",
           "color_shadow": "#a8e8e2",
           "color_image_background": "#fafafa",

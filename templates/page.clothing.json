@@ -71,26 +71,13 @@
             "color_overlay": "#000000",
             "overlay_opacity": 30
           }
-        },
-        "collection_LcdicY": {
-          "type": "collection",
-          "settings": {
-            "collection": "clothing",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
         }
       },
       "block_order": [
         "collection_NhTXbA",
         "collection_3z8TTM",
         "collection_kztCzX",
-        "collection_dKdwhy",
-        "collection_LcdicY"
+        "collection_dKdwhy"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

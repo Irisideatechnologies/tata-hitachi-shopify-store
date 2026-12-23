@@ -11,6 +11,7 @@
   "sections": {
     "main-page": {
       "type": "main-page",
+      "disabled": true,
       "settings": {
         "heading_size": "title-sm",
         "heading_alignment": "text-left",
@@ -90,7 +91,7 @@
         "carousel_on_desktop": false,
         "columns_mobile": "1",
         "swipe_on_mobile": true,
-        "heading": "",
+        "heading": "Clothing&nbsp;",
         "heading_size": "title-md",
         "heading_alignment": "text-left md:items-end md:flex-row",
         "heading_tag": "h2",

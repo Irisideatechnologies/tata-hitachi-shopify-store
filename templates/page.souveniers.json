@@ -24,10 +24,10 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_kFpGhV": {
+        "collection_Wn4zg7": {
           "type": "collection",
           "settings": {
-            "collection": "travel-sling-bag",
+            "collection": "kids-sticker-set",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -36,10 +36,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_HgqngA": {
+        "collection_C44wdJ": {
           "type": "collection",
           "settings": {
-            "collection": "travel-duffle-bag",
+            "collection": "souvenirs-accessories-golf-ball",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -48,10 +48,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_FxzA4V": {
+        "collection_hrUtaD": {
           "type": "collection",
           "settings": {
-            "collection": "travel-umbrella",
+            "collection": "souvenirs-accessories-luggage-tag",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -60,10 +60,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_UcDy6P": {
+        "collection_TKrQKK": {
           "type": "collection",
           "settings": {
-            "collection": "travel-foldable-utility-bag",
+            "collection": "clothing-magnetic-badge",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -72,10 +72,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_HNidwK": {
+        "collection_E6UTbN": {
           "type": "collection",
           "settings": {
-            "collection": "office-essentials-backpack",
+            "collection": "souvenirs-accessories-mini-photo-frame",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -84,10 +84,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_78i6Aw": {
+        "collection_qqxEU6": {
           "type": "collection",
           "settings": {
-            "collection": "travel-travel-organizer",
+            "collection": "souvenirs-accessories-fridge-magnet",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -96,10 +96,10 @@
             "overlay_opacity": 30
           }
         },
-        "collection_txmftx": {
+        "collection_EHd3Vq": {
           "type": "collection",
           "settings": {
-            "collection": "travel-neck-pillow",
+            "collection": "souvenirs-accessories-keychain",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -110,13 +110,13 @@
         }
       },
       "block_order": [
-        "collection_kFpGhV",
-        "collection_HgqngA",
-        "collection_FxzA4V",
-        "collection_UcDy6P",
-        "collection_HNidwK",
-        "collection_78i6Aw",
-        "collection_txmftx"
+        "collection_Wn4zg7",
+        "collection_C44wdJ",
+        "collection_hrUtaD",
+        "collection_TKrQKK",
+        "collection_E6UTbN",
+        "collection_qqxEU6",
+        "collection_EHd3Vq"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

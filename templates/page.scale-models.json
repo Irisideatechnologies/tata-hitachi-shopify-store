@@ -24,46 +24,10 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
-        "collection_kFpGhV": {
+        "collection_DwPUQL": {
           "type": "collection",
           "settings": {
-            "collection": "travel-sling-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_HgqngA": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-duffle-bag",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_FxzA4V": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-umbrella",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
-        "collection_UcDy6P": {
-          "type": "collection",
-          "settings": {
-            "collection": "travel-foldable-utility-bag",
+            "collection": "scale-model-backhoe-loader",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -110,10 +74,7 @@
         }
       },
       "block_order": [
-        "collection_kFpGhV",
-        "collection_HgqngA",
-        "collection_FxzA4V",
-        "collection_UcDy6P",
+        "collection_DwPUQL",
         "collection_HNidwK",
         "collection_78i6Aw",
         "collection_txmftx"
@@ -123,7 +84,7 @@
         "card_style": "card",
         "image_type": "collection",
         "image_ratio": "square",
-        "show_products_count": false,
+        "show_products_count": true,
         "show_view_all": false,
         "columns": 4,
         "carousel_on_desktop": true,

@@ -24,6 +24,18 @@
     "collection_list_HfnKCE": {
       "type": "collection-list",
       "blocks": {
+        "collection_zByGnh": {
+          "type": "collection",
+          "settings": {
+            "collection": "scale-model-toy",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_DwPUQL": {
           "type": "collection",
           "settings": {
@@ -63,7 +75,7 @@
         "collection_txmftx": {
           "type": "collection",
           "settings": {
-            "collection": "travel-neck-pillow",
+            "collection": "scale-model-dump-truck",
             "title": "",
             "description": "",
             "overlay_content": false,
@@ -74,6 +86,7 @@
         }
       },
       "block_order": [
+        "collection_zByGnh",
         "collection_DwPUQL",
         "collection_HNidwK",
         "collection_78i6Aw",

@@ -21,24 +21,6 @@
         "narrow": true
       }
     },
-    "1798003504864798d2": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_c875dba_gD4pGt": {
-          "type": "ai_gen_block_c875dba",
-          "settings": {
-            "banner_option": "1",
-            "desktop_width_percent": 100,
-            "option_1_panel_1": "shopify://shop_images/Gemini_Generated_Image_c74417091695bdfe.png"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_c875dba_gD4pGt"
-      ],
-      "settings": {}
-    },
     "collection_list_zxqD9x": {
       "type": "collection-list",
       "blocks": {
@@ -123,7 +105,6 @@
   },
   "order": [
     "main-page",
-    "1798003504864798d2",
     "collection_list_zxqD9x"
   ]
 }

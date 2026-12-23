@@ -1,0 +1,137 @@
+{% doc %}
+  @prompt
+    Create a wide website banner for the Tata Hitachi merchandise store.
+    
+    Size: 2400 x 700 px.
+    Layout: 3 panels separated by clean slanted white dividers.
+    - Left: a group of young Indian adults wearing our T-shirts, hoodies and caps at
+      a construction site, with an orange excavator softly blurred behind.
+    - Middle: two people wearing our polo T-shirts and jacket, carrying our backpack.
+    - Right: close-up of a person holding our bottle or mug, wearing our cap.
+    
+    Style: realistic photography, natural light, premium look, orange, black and
+    grey brand colours, slight dark tone.
+    
+    Rules:
+    - Use the attached product photos. Keep colours, prints and logos exactly the
+      same. Do not invent new products or logos.
+    - No text, price or offer on the image.
+    - Keep faces and products away from the top, bottom and edges, so mobile
+      cropping does not cut them.
+    - Do not use any other brand.
+    
+    Show me 3 options. Do not add it to the live theme until I approve.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+{% style %}
+  .ai-merch-banner-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__frame {
+    display: grid;
+    grid-template-columns: 1.08fr 1fr 0.92fr;
+    width: 100%;
+    aspect-ratio: 2400 / 700;
+    overflow: hidden;
+    background: #292929;
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__panel {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 5.5%) 100%, 0 100%);
+    margin-right: -5.5%;
+    border-right: 7px solid #fff;
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__panel:last-child {
+    clip-path: none;
+    margin-right: 0;
+    border-right: 0;
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__panel img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.82);
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: #333;
+    color: #d6d6d6;
+    font: 14px/1.4 Arial, sans-serif;
+    text-align: center;
+    padding: 18px;
+  }
+  .ai-merch-banner-{{ ai_gen_id }}__placeholder svg {
+    display: none;
+  }
+  @media screen and (max-width: 749px) {
+    .ai-merch-banner-{{ ai_gen_id }}__frame {
+      aspect-ratio: 1 / 1.25;
+      grid-template-columns: 1fr;
+      grid-template-rows: repeat(3, 1fr);
+    }
+    .ai-merch-banner-{{ ai_gen_id }}__panel,
+    .ai-merch-banner-{{ ai_gen_id }}__panel:last-child {
+      clip-path: none;
+      margin: 0;
+      border-right: 0;
+      border-bottom: 5px solid #fff;
+    }
+  }
+{% endstyle %}
+<div class="ai-merch-banner-{{ ai_gen_id }}" style="width: {{ block.settings.desktop_width_percent }}%;" {{ block.shopify_attributes }}>
+  {% assign active_option = block.settings.banner_option %}
+  {% assign panel_one_key = 'option_' | append: active_option | append: '_panel_1' %}
+  {% assign panel_two_key = 'option_' | append: active_option | append: '_panel_2' %}
+  {% assign panel_three_key = 'option_' | append: active_option | append: '_panel_3' %}
+  {% assign panel_one = block.settings[panel_one_key] %}
+  {% assign panel_two = block.settings[panel_two_key] %}
+  {% assign panel_three = block.settings[panel_three_key] %}
+  <div class="ai-merch-banner-{{ ai_gen_id }}__frame" role="group" aria-label="Tata Hitachi merchandise banner option {{ active_option }}">
+    {% for i in (1..3) %}
+      {% assign panel_key = 'option_' | append: active_option | append: '_panel_' | append: i %}
+      {% assign panel_image = block.settings[panel_key] %}
+      <div class="ai-merch-banner-{{ ai_gen_id }}__panel">
+        {% if panel_image != blank %}
+          <img src="{{ panel_image | image_url: width: 1600 }}" alt="{{ panel_image.alt | escape }}" loading="lazy" width="{{ panel_image.width }}" height="{{ panel_image.height }}">
+        {% else %}
+          <div class="ai-merch-banner-{{ ai_gen_id }}__placeholder">
+            <div>{{ 'image' | placeholder_svg_tag }}Upload panel {{ i }} image for option {{ active_option }}</div>
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Merchandise banner",
+  "settings": [
+    {"type":"select","id":"banner_option","label":"Preview option","options":[{"value":"1","label":"Option 1"},{"value":"2","label":"Option 2"},{"value":"3","label":"Option 3"}],"default":"1"},
+    {"type":"range","id":"desktop_width_percent","label":"Desktop width","min":50,"max":100,"step":5,"unit":"%","default":100},
+    {"type":"header","content":"Option 1 images"},
+    {"type":"image_picker","id":"option_1_panel_1","label":"Left panel — group at site"},
+    {"type":"image_picker","id":"option_1_panel_2","label":"Middle panel — apparel and backpack"},
+    {"type":"image_picker","id":"option_1_panel_3","label":"Right panel — drinkware and cap"},
+    {"type":"header","content":"Option 2 images"},
+    {"type":"image_picker","id":"option_2_panel_1","label":"Left panel — group at site"},
+    {"type":"image_picker","id":"option_2_panel_2","label":"Middle panel — apparel and backpack"},
+    {"type":"image_picker","id":"option_2_panel_3","label":"Right panel — drinkware and cap"},
+    {"type":"header","content":"Option 3 images"},
+    {"type":"image_picker","id":"option_3_panel_1","label":"Left panel — group at site"},
+    {"type":"image_picker","id":"option_3_panel_2","label":"Middle panel — apparel and backpack"},
+    {"type":"image_picker","id":"option_3_panel_3","label":"Right panel — drinkware and cap"}
+  ],
+  "presets": [{"name":"Merchandise banner"}],
+  "tag": null,
+  "class": "merchandise-banner"
+}
+{% endschema %}

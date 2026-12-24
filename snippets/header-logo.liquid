@@ -22,10 +22,10 @@
     <a
       href="{{ routes.root_url }}"
       itemprop="url"
-      class="header__logo-link{% if white_logo %} has-white-logo{% endif %} flex items-center relative"
+      class="header__logo-link{% if white_logo != blank %} has-white-logo{% endif %} flex items-center relative"
     >
       <span class="sr-only">{{ shop.name }}</span>
-      
+
       {%- comment -%} Desktop logo {%- endcomment -%}
       {%- capture sizes -%}{{ settings.logo_width }}px{%- endcapture -%}
       {%- capture widths -%}{{ settings.logo_width | times: 1.5 | at_most: logo.width | round }}, {{ settings.logo_width | times: 2 | at_most: logo.width }}, {{ settings.logo_width | times: 3 | at_most: logo.width }}{%- endcapture -%}
@@ -41,7 +41,7 @@
         echo logo_mobile | image_url: width: logo_mobile.width | image_tag: loading: 'lazy', widths: mobile_widths, sizes: mobile_sizes, style: mobile_style, preload: true, itemprop: 'logo', is: 'lazy-image', class: 'logo md:hidden'
       -%}
 
-      {%- if white_logo -%}
+      {%- if white_logo != blank -%}
         {%- comment -%} Desktop logo {%- endcomment -%}
         {%- capture sizes -%}{{ settings.logo_width }}px{%- endcapture -%}
         {%- capture widths -%}{{ settings.logo_width | times: 1.5 | at_most: white_logo.width | round }}, {{ settings.logo_width | times: 2 | at_most: white_logo.width }}, {{ settings.logo_width | times: 3 | at_most: white_logo.width }}{%- endcapture -%}

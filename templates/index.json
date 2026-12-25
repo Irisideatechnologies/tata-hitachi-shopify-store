@@ -540,6 +540,84 @@
             "image_card_RMETVL"
           ]
         },
+        "group_qEhxGp": {
+          "type": "group",
+          "name": "t:blocks.group.name",
+          "settings": {
+            "link": "",
+            "accessibility_info": "",
+            "open_in_new_tab": false,
+            "content_direction": "col",
+            "vertical_on_mobile": true,
+            "content_wrap": false,
+            "horizontal_alignment": "start",
+            "vertical_alignment": "center",
+            "horizontal_alignment_flex_direction_column": "start",
+            "vertical_alignment_flex_direction_column": "center",
+            "gap": 12,
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "custom_height": 100,
+            "background_media": "none",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_radius": 0,
+            "toggle_overlay": false,
+            "overlay_color": "#00000026",
+            "overlay_style": "solid",
+            "gradient_direction": "to top",
+            "custom_colors": false,
+            "color_text": "",
+            "color_background": "",
+            "gradient_background": "",
+            "color_button_text": "",
+            "color_button_background": "",
+            "color_button_gradient": "",
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "image_card_MqeMep": {
+              "type": "image-card",
+              "name": "t:blocks.image-card.name",
+              "settings": {
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
+                "aspect_ratio": "adapt",
+                "button_alignment": "left",
+                "button_label": "Travel",
+                "button_link": "shopify://collections/travel",
+                "button_style": "link",
+                "button_external": false,
+                "button_icon": false,
+                "button_icon_only": false,
+                "aspect_ratio_mobile": "adapt",
+                "width": "fill",
+                "custom_width": 100,
+                "width_mobile": "fill",
+                "custom_width_mobile": 100,
+                "color_scheme": "",
+                "color_overlay": "#000000",
+                "overlay_opacity": 0,
+                "border": "none",
+                "border_width": 1,
+                "border_opacity": 100,
+                "border_radius": 20
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "image_card_MqeMep"
+          ]
+        },
         "group_B938V4": {
           "type": "group",
           "name": "t:blocks.group.name",
@@ -652,6 +730,7 @@
         "group_KXTMUh",
         "group_9cctFb",
         "group_hkm7fg",
+        "group_qEhxGp",
         "group_B938V4"
       ],
       "name": "t:sections.custom-section.name",

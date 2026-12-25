@@ -199,10 +199,10 @@
         "image_height": "adapt",
         "content_width": "small",
         "image_height_mobile": "adapt",
-        "accessibility_info": "Slideshow about our brand",
+        "accessibility_info": "",
         "padding_top": 0,
         "padding_bottom": 0,
-        "enable_parallax": true,
+        "enable_parallax": false,
         "parallax_direction": "vertical"
       }
     },

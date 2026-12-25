@@ -433,7 +433,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/THCM_Website_Thumbnail_Drinkware.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnail_Scale_model.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Drinkware",
@@ -511,7 +511,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/THCM_Website_Thumbnail_Travel.jpg",
+                "image": "shopify://shop_images/THCM_Website_Thumbnails_Clothing.png",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Travel",

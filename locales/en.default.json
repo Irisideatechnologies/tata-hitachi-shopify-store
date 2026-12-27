@@ -638,7 +638,7 @@
   "shopify": {
     "checkout": {
       "general": {
-        "complete_purchase_button_label": "I confirm this order and authorise Tata Hitachi to deduct the amount from my salary."
+        "complete_purchase_button_label": "I confirm my order and consent to salary deduction by Tata Hitachi. "
       }
     }
   }

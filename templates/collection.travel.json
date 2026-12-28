@@ -130,6 +130,7 @@
           "type": "collection",
           "settings": {
             "collection": "travel-travel-organizer",
+            "image": "shopify://shop_images/004_Tata_Hitachi_Travel_Organiser_BS01100_4.jpg",
             "title": "",
             "description": "",
             "overlay_content": false,

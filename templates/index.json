@@ -502,6 +502,7 @@
         "group_hkm7fg": {
           "type": "group",
           "name": "t:blocks.group.name",
+          "disabled": true,
           "settings": {
             "link": "",
             "accessibility_info": "",
@@ -580,6 +581,7 @@
         "group_qEhxGp": {
           "type": "group",
           "name": "t:blocks.group.name",
+          "disabled": true,
           "settings": {
             "link": "",
             "accessibility_info": "",

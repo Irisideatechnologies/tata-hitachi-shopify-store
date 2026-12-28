@@ -391,7 +391,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/Banners_Kids_2460_x_1140px.jpg_1.jpg",
+                "image": "shopify://shop_images/Banners_Drinkware_410_x_190px.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Office",
@@ -706,7 +706,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/Banners_Kids_2460_x_1140px.jpg_1.jpg",
+                "image": "shopify://shop_images/Banners_Souvenir_410_x_190px.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "right",
                 "button_label": "Drinkware",
@@ -734,7 +734,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/Banners_Kids_2460_x_1140px.jpg_1.jpg",
+                "image": "shopify://shop_images/Banners_Travel_410_x_190px.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Souveniers",

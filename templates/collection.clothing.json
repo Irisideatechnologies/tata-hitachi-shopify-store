@@ -21,7 +21,7 @@
         "breadcrumb": {
           "type": "breadcrumb",
           "settings": {
-            "show_collections_link": true,
+            "show_collections_link": false,
             "show_collection_title": true
           }
         }

@@ -16,12 +16,11 @@
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
           "settings": {
-            "image": "shopify://shop_images/Gemini_Generated_Image_c74417091695bdfe.png",
+            "image": "shopify://shop_images/Banner_Clothing_1247_x_340px.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,
-            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Cart.jpg",
             "aspect_ratio_mobile": "adapt",
             "horizontal_alignment": "start",
             "color_scheme": "",
@@ -57,7 +56,7 @@
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
           "settings": {
-            "image": "shopify://shop_images/Banner_Clothing_1247_x_340px.jpg",
+            "image": "shopify://shop_images/Banner_Office_Essentials_1247_x_340px.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",

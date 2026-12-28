@@ -57,12 +57,11 @@
           "type": "_slide-image",
           "name": "t:blocks.image-slide.name",
           "settings": {
-            "image": "shopify://shop_images/THCM_Website_Banner_Range_of_Products.jpg",
+            "image": "shopify://shop_images/Banner_Clothing_1247_x_340px.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,
-            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Range_of_Products.jpg",
             "aspect_ratio_mobile": "portrait",
             "horizontal_alignment": "start",
             "color_scheme": "",
@@ -97,12 +96,11 @@
         "slide-1": {
           "type": "_slide-image",
           "settings": {
-            "image": "shopify://shop_images/THCM_Website_Banner_Scale_Models.jpg",
+            "image": "shopify://shop_images/Banner_Scale_model_1247_x_340px.jpg",
             "aspect_ratio": "adapt",
             "link": "",
             "accessibility_info": "",
             "external": false,
-            "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Scale_Models.jpg",
             "aspect_ratio_mobile": "portrait",
             "horizontal_alignment": "center",
             "color_scheme": "scheme-1",

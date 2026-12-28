@@ -21,7 +21,7 @@
         "breadcrumb": {
           "type": "breadcrumb",
           "settings": {
-            "show_collections_link": true,
+            "show_collections_link": false,
             "show_collection_title": true
           }
         }
@@ -33,7 +33,7 @@
       "settings": {
         "transparent_header": false,
         "show_image": true,
-        "image": "shopify://shop_images/THCM_Website_Thumbnail_Kids.jpg",
+        "image": "shopify://shop_images/Banners_Kids_410_x_190px.jpg",
         "image_height": "400px",
         "content_position": "md:items-center md:justify-start",
         "text_alignment": "left",

@@ -167,7 +167,8 @@
           "type": "collection",
           "settings": {
             "collection": "travel-backpack",
-            "title": "",
+            "image": "shopify://shop_images/002_Tata_Hitachi_Backpack_BS01102_2.jpg",
+            "title": "Travel backpack",
             "description": "",
             "overlay_content": false,
             "color_text": "#ffffff",

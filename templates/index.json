@@ -363,7 +363,7 @@
               "type": "image-card",
               "name": "t:blocks.image-card.name",
               "settings": {
-                "image": "shopify://shop_images/THCM_Website_Banner_Clothing.jpg",
+                "image": "shopify://shop_images/Banners_Kids_410_x_190px.jpg",
                 "aspect_ratio": "adapt",
                 "button_alignment": "right",
                 "button_label": "Kids",
@@ -372,7 +372,6 @@
                 "button_external": false,
                 "button_icon": false,
                 "button_icon_only": false,
-                "image_mobile": "shopify://shop_images/THCM_Website_Phone_Banner_Clothing.jpg",
                 "aspect_ratio_mobile": "adapt",
                 "width": "fill",
                 "custom_width": 100,

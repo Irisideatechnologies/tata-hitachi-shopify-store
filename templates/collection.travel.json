@@ -170,8 +170,7 @@
         "collection_8i6xGB": {
           "type": "collection",
           "settings": {
-            "collection": "travel-backpack",
-            "image": "shopify://shop_images/002_Tata_Hitachi_Backpack_BS01102_2.jpg",
+            "collection": "office-essentials-backpack",
             "title": "Travel backpack",
             "description": "",
             "overlay_content": false,
@@ -219,8 +218,7 @@
         "collection_rHrmwA": {
           "type": "collection",
           "settings": {
-            "collection": "travel-luggage-tag",
-            "image": "shopify://shop_images/Tata_Hitachi_Luggage_Tag_BS01151_3.jpg",
+            "collection": "souvenirs-accessories-luggage-tag",
             "title": "Luggage Tags",
             "description": "",
             "overlay_content": false,

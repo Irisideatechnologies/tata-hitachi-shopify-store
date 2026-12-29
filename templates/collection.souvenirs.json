@@ -162,18 +162,6 @@
             "overlay_opacity": 30
           }
         },
-        "collection_8i6xGB": {
-          "type": "collection",
-          "settings": {
-            "collection": "souvenirs-accessories-mini-photo-frame",
-            "title": "",
-            "description": "",
-            "overlay_content": false,
-            "color_text": "#ffffff",
-            "color_overlay": "#000000",
-            "overlay_opacity": 30
-          }
-        },
         "collection_YzaxFH": {
           "type": "collection",
           "settings": {
@@ -203,7 +191,6 @@
         "collection_f3jrBN",
         "collection_dkDwHp",
         "collection_CNitXV",
-        "collection_8i6xGB",
         "collection_YzaxFH",
         "collection_yCTifJ"
       ],

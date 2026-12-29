@@ -162,6 +162,30 @@
             "overlay_opacity": 30
           }
         },
+        "collection_NLypEm": {
+          "type": "collection",
+          "settings": {
+            "collection": "clothing-magnetic-badge",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
+        "collection_fhyBRX": {
+          "type": "collection",
+          "settings": {
+            "collection": "souvenirs-accessories-luggage-tag",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
+        },
         "collection_YzaxFH": {
           "type": "collection",
           "settings": {
@@ -191,6 +215,8 @@
         "collection_f3jrBN",
         "collection_dkDwHp",
         "collection_CNitXV",
+        "collection_NLypEm",
+        "collection_fhyBRX",
         "collection_YzaxFH",
         "collection_yCTifJ"
       ],

@@ -30,6 +30,10 @@
         "title",
         "breadcrumb"
       ],
+      "custom_css": [
+        "h1.banner__title {color: #ffffff;}",
+        ".breadcrumb,.breadcrumb a {color: #ffffff;}"
+      ],
       "settings": {
         "transparent_header": false,
         "show_image": true,

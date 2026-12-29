@@ -185,6 +185,18 @@
             "color_overlay": "#000000",
             "overlay_opacity": 30
           }
+        },
+        "collection_wiVX9w": {
+          "type": "collection",
+          "settings": {
+            "collection": "scale-model-toy",
+            "title": "",
+            "description": "",
+            "overlay_content": false,
+            "color_text": "#ffffff",
+            "color_overlay": "#000000",
+            "overlay_opacity": 30
+          }
         }
       },
       "block_order": [
@@ -192,7 +204,8 @@
         "collection_dkDwHp",
         "collection_CNitXV",
         "collection_8i6xGB",
-        "collection_YzaxFH"
+        "collection_YzaxFH",
+        "collection_wiVX9w"
       ],
       "name": "t:sections.collection-list.name",
       "settings": {

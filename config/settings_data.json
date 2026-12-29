@@ -191,7 +191,7 @@
     "color_schemes": {
       "scheme-1": {
         "settings": {
-          "color_text": "#181818",
+          "color_text": "#404040",
           "color_background": "#ffffff",
           "color_highlight": "#F16623",
           "color_keyboard_focus": "#0b61cd",

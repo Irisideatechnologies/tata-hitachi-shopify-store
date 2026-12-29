@@ -20,7 +20,7 @@
         "add_discount_code": true,
         "show_view_cart_button": true,
         "show_checkout_button": true,
-        "color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
         "show_free_shipping_bar": false,
         "free_shipping_minimum_amount": "1000",
         "cart_recommendations_enabled": true,

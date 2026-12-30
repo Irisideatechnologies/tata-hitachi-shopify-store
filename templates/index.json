@@ -673,7 +673,7 @@
                 "aspect_ratio": "adapt",
                 "button_alignment": "right",
                 "button_label": "Souveniers",
-                "button_link": "shopify://collections/all",
+                "button_link": "shopify://collections/souvenirs-accessories",
                 "button_style": "link",
                 "button_external": false,
                 "button_icon": false,

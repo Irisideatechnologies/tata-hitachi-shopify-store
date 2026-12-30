@@ -358,7 +358,7 @@
                 "aspect_ratio": "adapt",
                 "button_alignment": "left",
                 "button_label": "Drinkware",
-                "button_link": "shopify://collections/kids-categories",
+                "button_link": "shopify://collections/drinkware-lunch-box",
                 "button_style": "link",
                 "button_external": false,
                 "button_icon": false,

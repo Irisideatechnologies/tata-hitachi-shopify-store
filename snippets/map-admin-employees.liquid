@@ -433,7 +433,7 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) errors.email = 'Enter a valid email.';
       if (!/^\d{5}$/.test(values.employeeId)) errors.employeeId = 'User ID must be exactly 5 digits.';
       if (!values.ticketId) errors.ticketId = 'Ticket ID is required.';
-      if (!/^(\+91[\s-]?)?\d{10}$/.test(values.phone)) errors.phone = 'Enter a 10-digit phone number (optionally with +91).';
+      if (values.phone && !/^(\+91[\s-]?)?\d{10}$/.test(values.phone)) errors.phone = 'Enter a 10-digit phone number (optionally with +91).';
       if (!isEdit && !values.password) errors.password = 'Password is required.';
       else if (values.password && values.password.length < 8) errors.password = 'Password must be at least 8 characters.';
       return errors;
@@ -461,7 +461,8 @@
       setFormError('');
       if (Object.keys(errors).length) return;
 
-      var body = { name: values.name, email: values.email, employeeId: values.employeeId, ticketId: values.ticketId, phone: values.phone };
+      var body = { name: values.name, email: values.email, employeeId: values.employeeId, ticketId: values.ticketId };
+      if (values.phone) body.phone = values.phone;
       if (values.password) body.password = values.password;
       if (!isEdit) body.role = form.elements.admin.checked ? 'admin' : 'employee';
 

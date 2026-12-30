@@ -453,7 +453,7 @@
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
-                "border_radius": 0
+                "border_radius": 20
               },
               "blocks": {}
             }
